@@ -1,0 +1,28 @@
+# UWV-materiaal blijft buiten GitHub.
+# In git staan alleen de instructies van de agent, nooit bronnen, voorbeelden of notities.
+
+# Werkmap: bronmateriaal, voorbeeldnotities, concepten en Word-bestanden van een sessie
+werkmap/*
+!werkmap/LEESMIJ.md
+
+# Vangnet: documenten en exports die buiten de werkmap terechtkomen
+*.docx
+*.doc
+*.dotx
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.pptx
+*.vtt
+*.eml
+*.msg
+*.png
+*.jpg
+*.jpeg
+
+# Python en editors
+__pycache__/
+*.pyc
+.DS_Store
+~$*
