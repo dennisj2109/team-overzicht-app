@@ -4,6 +4,25 @@
 
 Elke lezer begint met dezelfde vraag: wat moet ik besluiten, en kan ik dat op basis van dit stuk? Daarna verschilt wat de lezer nodig heeft.
 
+## Portefeuilleteam Digitaal
+
+**Wie de lezers zijn.** Een klein team: het lid van de Raad van Bestuur met IT in portefeuille als voorzitter, de CIO, de CTO en de gebruiker zelf. De lezers zijn deskundig en kennen de lopende trajecten. De notitie is een voorstel van een lid aan het team.
+
+**Waar de lezers op letten.** Dit is een verwachting op basis van hun rol, geen vastgelegde werkwijze:
+
+- de voorzitter: het risico voor UWV, de precedentwerking, en of het stuk door moet naar de Raad van Bestuur;
+- de CIO: of het past binnen beleid en kaders, en wat een uitzondering betekent voor volgende verzoeken;
+- de CTO: of het past in de architectuur, of het te beheren is, en wat de technische vrijgave vraagt.
+
+**Wat dat betekent voor de notitie.**
+
+- Techniek hoeft niet te worden uitgelegd, maar moet precies zijn. Een onnauwkeurigheid valt hier op.
+- Zeg per lid wat er van hem of haar wordt gevraagd, als het voorstel iets raakt waar dat lid over gaat.
+- Maak het verzoek smal en controleerbaar: wat wel, wat uitdrukkelijk niet, en met welke waarborgen.
+- Schrijf de notitie zo dat zij ongewijzigd door kan naar de Raad van Bestuur, en laat het team bepalen of dat nodig is.
+
+**Vragen die je kunt verwachten.** Waar ligt de grens als we dit toestaan? Wie is verantwoordelijk als het misgaat? Wat vraagt dit van mijn organisatie? Moet dit naar de Raad van Bestuur?
+
 ## MT van de directie
 
 **Wat de lezer weet.** Kent het cluster, de teams en de lopende afspraken. MT-leden van andere clusters kennen de details van kanalen, IT of klantcontact niet altijd.
