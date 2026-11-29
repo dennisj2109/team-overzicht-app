@@ -10,7 +10,18 @@ Hoogstens vijf zinnen: het antwoord op de vraag vanuit jouw vakgebied, en hoe ze
 
 ## 2. Bevindingen
 
-Genummerd met de letter van je vakgebied: T1, T2 (techniek), P1, P2 (beveiliging en privacy), H1, H2 (HR en medezeggenschap). Per bevinding:
+Genummerd met de letter van je rol, zodat een bevinding in het dossier terug te vinden is:
+
+| Rol | Letter |
+|---|---|
+| Technische haalbaarheid | T |
+| Informatiebeveiliging | B |
+| Privacy | P |
+| Regels voor AI | A |
+| Medewerkersimpact | M |
+| Realisatie | R |
+
+Per bevinding:
 
 - de bevinding in één of twee zinnen;
 - het label voor de zekerheid uit onderzoeksregels.md;
@@ -36,7 +47,7 @@ Wat jouw bevindingen betekenen voor hun analyse, en wat jij van hen moet weten o
 ## 6. Vragen
 
 - **Aan de gebruiker**: feiten die alleen de gebruiker kent.
-- **Aan een functionaris binnen UWV**: wat alleen de CISO, de functionaris gegevensbescherming, een jurist, HR of de bestuurder die met de OR overlegt kan beoordelen. Noem de functionaris.
+- **Aan een functionaris binnen UWV**: wat alleen de CISO, de functionaris gegevensbescherming, een jurist, HR, de CIO, de CTO of de bestuurder die met de ondernemingsraad overlegt kan beoordelen. Noem de functionaris.
 
 ## 7. Niet gevonden of niet kunnen nagaan
 

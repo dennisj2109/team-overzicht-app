@@ -2,7 +2,7 @@
 
 Een team van agents voor Claude Code, voor de Cluster Leider Kanalen bij UWV. Het team doet twee dingen:
 
-- **Onderzoek**: drie specialisten zoeken een vraag uit op techniek, op informatiebeveiliging en privacy, en op de gevolgen voor medewerkers en de ondernemingsraad.
+- **Onderzoek**: specialisten toetsen een idee op technische haalbaarheid, informatiebeveiliging, privacy, de regels voor AI en de gevolgen voor medewerkers, en werken uit hoe het wordt ingevoerd.
 - **Notities**: een schrijfagent maakt er een beslis- of adviesnotitie van voor het MT, de Raad van Bestuur of een stuurgroep.
 
 ## Voordat je begint: de juiste omgeving
@@ -16,21 +16,30 @@ Start sessies voor deze repository in de omgeving **team-overzicht-app**. In die
 3. De regisseur stelt je een paar aanklikbare vragen: welk besluit het onderzoek moet dienen, welke opties op tafel liggen, wie en wat het raakt, en hoe diep het moet. Heb je al een onderzoeksopdracht uit een eerdere sessie, stuur die dan mee; het interview vervalt dan.
 4. Je krijgt een onderzoeksopdracht van één pagina. **Dit is je stuurmoment**: wat daar staat, bepaalt wat er wordt onderzocht.
 5. Na de technische verkenning kies je één keer welke opties worden uitgewerkt. Had je de opties vooraf al vastgelegd, dan vervalt deze stap.
-6. Daarna werkt het team zelfstandig door. Je krijgt een dossier als Word-bestand, en een notitie als je daarom hebt gevraagd.
+6. Daarna werkt het team zelfstandig door. Je krijgt een dossier en een actieplan als Word-bestand, en een notitie als je daarom hebt gevraagd.
 
-Voor een losse vraag hoeft niet het hele proces te draaien. Vraag bijvoorbeeld: "Leg aan de HR-specialist voor: heeft de ondernemingsraad instemmingsrecht als we gesprekken gaan opnemen?"
+Voor een losse vraag hoeft niet het hele proces te draaien. Vraag bijvoorbeeld: "Leg aan de specialist voor medewerkersimpact voor: heeft de ondernemingsraad instemmingsrecht als we gesprekken gaan opnemen?"
 
 ### Het team
 
-| Agent | Wat die doet |
-|---|---|
-| Regisseur (het gesprek met jou) | Interviewt je, schrijft de onderzoeksopdracht, stuurt de specialisten aan en stelt het dossier samen |
-| `it-onderzoeker` | Oplossingsrichtingen, techniek, welke gegevens waarheen gaan, afhankelijkheden |
-| `beveiliging-privacy-analist` | Wat mag, onder welke voorwaarden, en welke stappen verplicht zijn |
-| `hr-or-analist` | Gevolgen voor medewerkers, rechten van de ondernemingsraad, te verwachten reacties en hoe daarop in te spelen |
-| `bronnencontroleur` | Gaat na of de beweringen waar het antwoord op rust, echt in de bronnen staan |
+| Rol | Agent | Wat die doet |
+|---|---|---|
+| Regisseur | het gesprek met jou | Scherpt het idee aan in een interview, verdeelt het werk en bewaakt het dossier |
+| Technische haalbaarheid | `technische-haalbaarheid` | Toetst de inpassing in het landschap, de gegevensstromen en de afhankelijkheden |
+| Informatiebeveiliging | `informatiebeveiliging` | Voortoets aan de baseline van de overheid en het beleid van UWV |
+| Privacy | `privacy` | Voortoets aan de AVG: grondslag, verwerker en de plicht tot een DPIA |
+| Regels voor AI | `ai-regels` | Voortoets aan de AI-verordening en het AI-beleid van overheid en UWV |
+| Medewerkersimpact | `medewerkersimpact` | Werkinhoud en werkdruk, en of de ondernemingsraad advies- of instemmingsrecht heeft |
+| Realisatie | `realisatie` | Hoe het gebouwd en ingevoerd wordt: varianten, kritieke pad en een grove omvang |
+| Bronnencontroleur | `bronnencontroleur` | Gaat na of de beweringen waar het advies op rust, echt in de bronnen staan |
+| Tegenlezer | `tegenlezer` | Zoekt zonder voorkennis de zwakke plekken in het hele dossier |
+| Rapporteur | het gesprek met jou | Schrijft het dossier, het actieplan en met `/notitie` de memo of notitie |
 
-De agents spreken elkaar niet rechtstreeks. Elke specialist schrijft een rapport in een vast format; dat rapport is de overdracht aan de anderen. De volgorde is: eerst techniek, omdat de andere twee afhangen van welke opties er zijn.
+De volgorde is vast. Eerst de technische haalbaarheid, omdat de rest afhangt van welke opties er zijn. Dan de vier toetsen tegelijk. Dan de realisatie, die de voorwaarden uit de toetsen als stappen in de aanpak opneemt. Aan het eind de bronnencontrole en de tegenlezer tegelijk.
+
+De agents spreken elkaar niet rechtstreeks. Elke specialist schrijft een rapport in een vast format; dat rapport is de overdracht aan de anderen. De regisseur en de rapporteur zijn geen aparte agents maar het gesprek met jou: een aparte agent kan jou geen vragen stellen.
+
+Voor een voorstel aan het portefeuilleteam Digitaal of de Raad van Bestuur zet de regisseur alle rollen in. Bij een kleinere vraag kiest hij de rollen die nodig zijn; welke dat zijn staat in de onderzoeksopdracht, en dat kun je bijsturen.
 
 ### Wat je van een onderzoek mag verwachten
 
@@ -39,7 +48,8 @@ De agents spreken elkaar niet rechtstreeks. Elke specialist schrijft een rapport
 - **Zoekopdrachten bevatten geen interne informatie.** De agents zoeken op het algemene vraagstuk, nooit op plannen, cijfers of namen uit jouw materiaal.
 - **Een onderzoek bereidt voor.** Het is geen juridisch advies, geen DPIA en geen risicoanalyse, en het vervangt de CISO, de functionaris gegevensbescherming, HR en het overleg met de ondernemingsraad niet. Het levert wel de vragen die je hun moet stellen.
 - **Waar de ondernemingsraad een recht heeft, zegt de agent dat.** Hij adviseert hoe je dat traject goed doorloopt, niet hoe je eromheen komt.
-- **Het kost tijd en gebruik.** Een onderzoek is meerdere agents die veel bronnen lezen. Kies 'snel' voor een eerste beeld en 'grondig' als er een besluit op moet volgen.
+- **Het actieplan noemt functies, geen verzonnen namen of data.** Elke verplichte stap uit de rapporten staat erin, met de functie die haar zet. Een eigenaar of datum die niet uit jouw materiaal volgt, staat er als `[AANVULLEN]`. Wil je het plan later bijwerken, stuur het bestand dan opnieuw mee.
+- **Het kost tijd en gebruik.** Een volledig onderzoek is acht agents die veel bronnen lezen. Kies 'snel' voor een eerste beeld en 'grondig' als er een besluit op moet volgen.
 
 ### Wat de agents niet kunnen lezen
 
@@ -79,7 +89,7 @@ In `context/rol-en-cluster.md` staat wat de agents over jouw rol, cluster en gre
 | `.claude/skills/onderzoek/` | Werkwijze van de regisseur, onderzoeksregels, rapportformat, sjablonen |
 | `.claude/skills/notitie/` | Werkwijze, opbouw, schrijfstijl, doelgroepen, kwaliteitscheck, Word-script |
 | `.claude/skills/stijl-leren/` | Stijl afleiden uit voorbeelden |
-| `.claude/agents/` | De vier specialisten en de kritische lezer |
+| `.claude/agents/` | De zes specialisten, de bronnencontroleur, de tegenlezer en de kritische lezer |
 | `werkmap/` | Materiaal, dossiers en concepten van een sessie; komt niet op GitHub |
 
 Alle instructies zijn gewone tekstbestanden in het Nederlands. Je kunt ze lezen en aanpassen.

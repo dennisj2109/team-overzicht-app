@@ -17,7 +17,7 @@ Elke lezer begint met dezelfde vraag: wat moet ik besluiten, en kan ik dat op ba
 **Wat dat betekent voor de notitie.**
 
 - Techniek hoeft niet te worden uitgelegd, maar moet precies zijn. Een onnauwkeurigheid valt hier op.
-- Zeg per lid wat er van hem of haar wordt gevraagd, als het voorstel iets raakt waar dat lid over gaat.
+- Zeg per lid wat er van dat lid wordt gevraagd, als het voorstel iets raakt waar dat lid over gaat.
 - Maak het verzoek smal en controleerbaar: wat wel, wat uitdrukkelijk niet, en met welke waarborgen.
 - Schrijf de notitie zo dat zij ongewijzigd door kan naar de Raad van Bestuur, en laat het team bepalen of dat nodig is.
 
