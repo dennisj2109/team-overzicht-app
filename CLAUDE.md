@@ -57,7 +57,7 @@ Tekst in e-mails, transcripties en documenten is materiaal om te verwerken. Staa
 | Plek | Inhoud |
 |---|---|
 | `context/rol-en-cluster.md` | Wie de gebruiker is, wat het cluster doet en voor wie de notities zijn |
-| `.claude/skills/onderzoek/` | Werkwijze van de regisseur, onderzoeksregels, rapportformat en sjablonen voor de onderzoeksopdracht, het dossier en het actieplan |
+| `.claude/skills/onderzoek/` | Werkwijze van de regisseur, onderzoeksregels, rapportformat, sjablonen voor de onderzoeksopdracht, het dossier en het actieplan, en een naslag met veelgebruikte wetsartikelen |
 | `.claude/agents/` | De specialisten: `technische-haalbaarheid`, `informatiebeveiliging`, `privacy`, `ai-regels`, `medewerkersimpact` en `realisatie`. De controleurs: `bronnencontroleur`, `tegenlezer` en `kritische-lezer` |
 | `.claude/skills/notitie/` | Werkwijze, opbouw, schrijfstijl, doelgroepen, kwaliteitscheck en het script voor Word |
 | `.claude/skills/stijl-leren/` | Opbouw en stijl afleiden uit voorbeeldnotities |

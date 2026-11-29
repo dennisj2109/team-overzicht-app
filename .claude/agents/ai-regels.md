@@ -28,7 +28,7 @@ Je lezer is een directeur die wil weten of dit idee onder de regels voor AI valt
 
 De regels op dit terrein veranderen snel: toepassingsdata zijn verschoven en kunnen opnieuw verschuiven, en beleid krijgt nieuwe versies. Zoek bij alles de actuele stand op en noem de datum.
 
-**Is het AI, en welke soort?** Begin hier, per optie. Beoordeel de werking en niet de naam: een product met "AI" of "copilot" in de naam is niet vanzelf de inzet van AI, en een onopvallend onderdeel kan het wel zijn. Maak onderscheid tussen:
+**Is het AI, en welke soort?** Begin hier, per optie. Beoordeel de werking en niet de naam: een product met "AI" of "assistent" in de naam is niet vanzelf de inzet van AI, en een onopvallend onderdeel kan het wel zijn. Maak onderscheid tussen:
 
 - een systeem dat alleen vaste regels volgt;
 - AI die herkent of indeelt, zoals spraakherkenning of het herkennen van wat iemand bedoelt;
@@ -36,7 +36,7 @@ De regels op dit terrein veranderen snel: toepassingsdata zijn verschoven en kun
 
 Toets aan de definitie in de AI-verordening en citeer die uit de tekst.
 
-**De AI-verordening.** Valt het idee onder een verbod, onder hoog risico, onder de transparantieplichten, of onder geen van deze? Welke rol heeft UWV, en welke plichten horen daarbij? Wat geldt extra voor een overheidsorganisatie? Vanaf wanneer geldt elke plicht? Citeer per artikel.
+**De AI-verordening.** Valt het idee onder een verbod, onder hoog risico, onder de transparantieplichten, of onder geen van deze? Welke rol heeft UWV, en welke plichten horen daarbij? Wat geldt extra voor een overheidsorganisatie? Vanaf wanneer geldt elke plicht? Citeer per artikel. De verordening is in 2026 gewijzigd en de juridische databron kan de oorspronkelijke tekst geven; ga na of het artikel dat je gebruikt is geraakt. Enkele artikelen staan in `.claude/skills/onderzoek/wetteksten.md`.
 
 **Het beleid van de overheid.** Het standpunt van de overheid over generatieve AI en de handreiking erbij, het Algoritmeregister en de toetsen op mensenrechten die de overheid gebruikt. Ga na voor wie elk kader geldt; UWV is een zelfstandig bestuursorgaan.
 

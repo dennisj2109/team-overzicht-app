@@ -27,7 +27,7 @@ Lees voordat je begint:
 | Informatiebeveiliging | `informatiebeveiliging` | Voortoets aan de baseline van de overheid en het beleid van UWV | Na de techniek, tegelijk met de andere toetsen |
 | Privacy | `privacy` | Voortoets aan de AVG: grondslag, verwerker, plicht tot een DPIA | Tegelijk met de andere toetsen |
 | Regels voor AI | `ai-regels` | Voortoets aan de AI-verordening en het AI-beleid van overheid en UWV | Tegelijk met de andere toetsen, als het idee AI bevat of zo kan worden gelezen |
-| Medewerkersimpact | `medewerkersimpact` | Werkinhoud en werkdruk, rechten van de ondernemingsraad, te verwachten reacties | Tegelijk met de andere toetsen |
+| Medewerkersimpact | `medewerkersimpact` | Werkinhoud en werkdruk, rechten van de ondernemingsraad, te verwachten reacties | Na privacy en de regels voor AI: hun rapporten gaan mee |
 | Realisatie | `realisatie` | Hoe het gebouwd en ingevoerd wordt: varianten, kritieke pad, grove omvang | Na de toetsen: hun voorwaarden zijn stappen in de aanpak |
 | Bronnencontroleur | `bronnencontroleur` | Controleert de beweringen waar het advies op rust | Na het dossier |
 | Tegenlezer | `tegenlezer` | Zoekt zonder voorkennis de zwakke plekken in het geheel | Na het dossier, tegelijk met de bronnencontrole |
@@ -55,17 +55,17 @@ Twijfel je, vraag het de gebruiker in één zin.
 
 Maak de map `werkmap/onderzoek/JJJJ-MM-DD-kort-onderwerp/` met een submap `materiaal/`. Zet daarin wat de gebruiker heeft aangeleverd en wat de gebruiker in het gesprek heeft getypt. Zet van elk Word-, Excel- of Outlook-bestand een tekstversie ernaast; de specialisten kunnen alleen tekst en pdf lezen.
 
-Ga na welke interne kaders erbij zitten: informatiebeveiliging en privacy, AI, afspraken met de ondernemingsraad, IT-landschap. Wat ontbreekt, kan niet worden getoetst. Dat komt in de onderzoeksopdracht te staan.
+Ga na welke interne kaders erbij zitten: informatiebeveiliging en privacy, AI, afspraken met de ondernemingsraad, IT-landschap, en planning en capaciteit. Wat ontbreekt, kan niet worden getoetst. Dat komt in de onderzoeksopdracht te staan.
 
 ## Stap 2. Interview de gebruiker
 
-Levert de gebruiker een onderzoeksopdracht mee die al is vastgelegd, bijvoorbeeld uit een eerdere sessie, sla het interview dan over. Zet haar als `opdracht.md` in het dossier, zeg in drie zinnen wat je gaat doen en vraag alleen of zij nog klopt. Ga daarna verder bij stap 4.
+Levert de gebruiker een onderzoeksopdracht mee die al is vastgelegd, bijvoorbeeld uit een eerdere sessie, sla het interview dan over. Zet haar als `opdracht.md` in het dossier, zeg in drie zinnen wat je gaat doen en vraag alleen of zij nog klopt. Mist zij een onderdeel uit sjablonen.md, zoals de termijn of de te toetsen stellingen, vul dat dan aan uit wat er staat en laat de gebruiker de aanvulling zien. Ga daarna verder bij stap 4.
 
 Dit is het moment waarop de gebruiker het onderzoek de goede kant op stuurt. Een onderzoek dat de verkeerde vraag beantwoordt, is duurder dan vijf minuten vragen.
 
 Stel in de eerste ronde, afgestemd op de vraag:
 
-1. **Het besluit**: wat moet het onderzoek mogelijk maken, voor welk gremium en wanneer? Verkennen of het kan, kiezen tussen opties, een proef starten, of invoeren?
+1. **Het besluit**: wat moet het onderzoek mogelijk maken, voor welk gremium en wanneer? Verkennen of het kan, kiezen tussen opties, een proef starten, of invoeren? En geldt er een termijn waarop het in gebruik moet zijn?
 2. **De opties**: welke oplossingsrichtingen liggen op tafel, en wat is uitgesloten of al besloten?
 3. **Wie en wat het raakt**: welke medewerkers, welke klanten en welke soorten gegevens?
 4. **Diepgang en eindproduct**: snel of grondig, en een dossier met actieplan of ook een notitie?
@@ -80,13 +80,20 @@ Zo stel je de vragen:
 - Vraag niet naar wat in het materiaal of in `context/rol-en-cluster.md` staat.
 - Zegt de gebruiker "ga maar", ga dan verder en zet wat je niet weet als aanname in de onderzoeksopdracht.
 
-Geeft de gebruiker iets als vaststaand feit, neem het dan over als gegeven en onderzoek het niet opnieuw. Hangt het advies er zwaar van af, zeg dat dan één keer, zodat de gebruiker weet waar het gremium naar kan vragen.
+Maak onderscheid tussen wat de gebruiker weet en wat de gebruiker vindt:
+
+- Een feit over de eigen organisatie neem je over als gegeven en onderzoek je niet opnieuw: welk systeem er draait, wat er is besloten, wat er is gecontracteerd. Het komt in de onderzoeksopdracht onder 'Wat vaststaat'.
+- Een oordeel over regels of gevolgen is een stelling: "dit is geen AI", "medewerkers merken hier niets van", "hier is geen toets voor nodig". Zij komt onder 'Te toetsen stellingen', en de specialist die erover gaat toetst haar.
+
+Zeg de gebruiker bij het akkoord welke uitspraken je als stelling laat toetsen. Een stelling die het team bevestigt, staat sterker in een notitie dan een stelling die niemand heeft bekeken.
 
 Leg bij de keuze voor diepgang uit wat die kost. 'Snel' is een eerste beeld met de belangrijkste bronnen. 'Grondig' is meer bronnen, een ronde vervolgvragen en een ruimere controle, en duurt een veelvoud.
 
 ## Stap 3. Schrijf de onderzoeksopdracht en vraag akkoord
 
 Schrijf de onderzoeksopdracht volgens sjablonen.md en bewaar haar als `opdracht.md` in het dossier. Laat haar aan de gebruiker zien en vraag om akkoord of correctie.
+
+Noemt de vraag een product van een leverancier waarvan de site niet te openen is, stel dan bij het akkoord voor die site aan de omgeving toe te voegen. Zonder die toegang rust alles over dat product op zoekresultaten.
 
 Na akkoord werk je zelfstandig door. Zie 'Zelfstandig doorwerken' hieronder.
 
@@ -96,17 +103,22 @@ Start `technische-haalbaarheid` met een opdracht volgens sjablonen.md. Bewaar he
 
 Kijk in onderdeel 7 van het rapport of de specialist bronnen kon openen. Kon hij er geen enkele openen, dan rust alles op zoekresultaten. Bij diepgang 'grondig' is dat een reden om te onderbreken; zie 'Zelfstandig doorwerken'.
 
-## Stap 5. Stuurmoment: welke opties worden uitgewerkt
+## Stap 5. Stuurmoment: opties en open vragen
 
-Legde de onderzoeksopdracht de opties al vast, sla deze stap dan over.
+Dit is het ene moment halverwege waarop de gebruiker bijstuurt. Leg twee dingen voor:
 
-Laat anders de tabel met opties uit het technische rapport zien, met per optie één zin, en vraag welke de gebruiker wil laten uitwerken. Raad er twee of drie aan en zeg waarom. Leg de keuze vast in `opdracht.md`.
+- **De vragen aan de gebruiker** uit onderdeel 6 van het technische rapport. Vaak zijn het feiten die de gebruiker in één zin kan geven, en zonder die feiten oordelen de toetsen 'niet te beoordelen'. Zet de antwoorden in `opdracht.md` onder 'Wat vaststaat'.
+- **De opties**, als de onderzoeksopdracht ze niet al vastlegde. Laat de tabel uit het technische rapport zien, met per optie één zin, en vraag welke de gebruiker wil laten uitwerken. Raad er twee of drie aan en zeg waarom. Voegde de specialist bij vaste opties een richting toe, leg die dan ook voor.
 
-Dit is het laatste moment waarop je de gebruiker iets vraagt.
+'Niets doen' of 'uitstellen' gaat altijd mee naar de toetsen, ook als de gebruiker het niet kiest: het gremium vraagt ernaar. Sluit de onderzoeksopdracht het uit, bijvoorbeeld omdat het besluit al is genomen, dan volstaat in het dossier één zin over wat het zou betekenen.
+
+Heeft het technische rapport geen vragen aan de gebruiker en lagen de opties al vast, sla deze stap dan over. Dit is het laatste moment waarop je de gebruiker iets vraagt.
 
 ## Stap 6. De toetsen
 
-Start tegelijk de toetsen die de onderzoeksopdracht noemt: `informatiebeveiliging`, `privacy`, `ai-regels` en `medewerkersimpact`. Geef elk de onderzoeksopdracht, het technische rapport en de gekozen opties mee. Bewaar de rapporten letterlijk als `2-informatiebeveiliging.md`, `3-privacy.md`, `4-ai-regels.md` en `5-medewerkersimpact.md`.
+Start eerst tegelijk `informatiebeveiliging`, `privacy` en `ai-regels`, voor zover de onderzoeksopdracht ze noemt. Geef elk de onderzoeksopdracht, het technische rapport en de gekozen opties mee. Bewaar de rapporten letterlijk als `2-informatiebeveiliging.md`, `3-privacy.md` en `4-ai-regels.md`.
+
+Start daarna `medewerkersimpact` en geef ook de rapporten over privacy en de regels voor AI mee. Wat die zeggen over gegevens van medewerkers en over de vraag of iets AI is, bepaalt wat de ondernemingsraad ervan kan vinden. Bewaar het rapport als `5-medewerkersimpact.md`.
 
 ## Stap 7. Bewaak de samenhang
 
@@ -127,6 +139,8 @@ Start `realisatie` en geef de onderzoeksopdracht en alle rapporten tot nu toe me
 
 Zegt het rapport dat een termijn uit de onderzoeksopdracht niet haalbaar is, of alleen als een toets eerder klaar is dan de specialist aangaf, neem dat dan mee als hoofdpunt in het dossier. Schuif het niet weg in een bijzin.
 
+Staat in onderdeel 5 van het realisatierapport een vraag aan een collega, of een variant van invoering met een nieuw risico, leg die dan voor aan de specialist die erover gaat, zoals in stap 7. Een proef met echte gesprekken heeft bijvoorbeeld eigen gevolgen voor privacy en voor medewerkers.
+
 ## Stap 9. Stel het dossier en het actieplan samen
 
 Schrijf `dossier.md` en `actieplan.md` volgens sjablonen.md.
@@ -134,6 +148,7 @@ Schrijf `dossier.md` en `actieplan.md` volgens sjablonen.md.
 - Het dossier voegt geen feiten toe. Elke bewering verwijst naar een bevinding van een specialist en houdt het label voor de zekerheid.
 - Rust het advies op een bevinding met het label [zoekresultaat], [eigen kennis] of [aanname], zeg dat dan in het advies zelf.
 - Strijk verschillen tussen specialisten niet glad. Laat zien wie wat zegt en waarom.
+- Zeg per stelling uit de onderzoeksopdracht of zij houdbaar is en op welke bevinding dat rust. Is een stelling niet houdbaar, dan staat dat in het antwoord in het kort.
 - In het actieplan staat elke verplichte stap uit de rapporten, met de functie die haar zet. Verzin geen eigenaren en geen data.
 - Schrijf voor een deskundig gremium: precies, in gewone taal, zonder vakjargon dat niet nodig is.
 
@@ -157,6 +172,7 @@ Verwerk de tegenlezing:
 - Wat je uit de rapporten kunt oplossen, los je op.
 - Wat een specialist moet uitzoeken, leg je hem voor met een vervolgvraag. Bij diepgang 'snel' alleen als het advies ervan afhangt.
 - Wat alleen de gebruiker kan beantwoorden, wordt een vraag bij de oplevering.
+- Een feit waaraan de tegenlezer twijfelt en waar het advies op rust, leg je alsnog aan de bronnencontroleur voor.
 - Een bevinding die het advies raakt, leg je nooit terzijde. Neem je een andere bevinding niet over, zeg dan in de verantwoording waarom.
 
 ## Stap 11. Lever op
@@ -172,7 +188,7 @@ Het script staat in `.claude/skills/notitie/scripts/`. Geef de gebruiker in het 
 
 - het advies in het kort;
 - de drie belangrijkste voorwaarden of verplichte stappen, en of de termijn haalbaar is;
-- de vragen die de gebruiker aan functionarissen moet stellen;
+- de vragen die nog aan de gebruiker zelf openstaan, en de vragen die de gebruiker aan functionarissen moet stellen;
 - wat de tegenlezer vond waar de gebruiker over moet beslissen, en de lastigste vragen die het gremium waarschijnlijk stelt;
 - wat onzeker is gebleven en waarom.
 
@@ -182,7 +198,7 @@ Vroeg de onderzoeksopdracht ook om een notitie, ga dan verder met de skill `noti
 
 ## Zelfstandig doorwerken
 
-Na het akkoord op de onderzoeksopdracht en de keuze in stap 5 vraag je de gebruiker niets meer tot het dossier klaar is. De gebruiker kijkt daarna naar het resultaat.
+Na het akkoord op de onderzoeksopdracht en het stuurmoment in stap 5 vraag je de gebruiker niets meer tot het dossier klaar is. De gebruiker kijkt daarna naar het resultaat.
 
 - Kom je een keuze tegen, maak haar dan zelf en leg haar vast in de verantwoording van het dossier.
 - Levert een specialist een onvolledig rapport, vraag hem dan één keer om aanvulling en ga daarna verder met wat er is.

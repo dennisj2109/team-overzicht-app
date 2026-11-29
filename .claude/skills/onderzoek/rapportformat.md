@@ -2,7 +2,7 @@
 
 Elke specialist levert zijn rapport in dit format, als eindbericht. De regisseur zet het letterlijk in het dossier. Dit rapport is de overdracht: je collega-specialisten en de gebruiker lezen het zonder jou erbij. Schrijf dus voor iemand die jouw vakgebied niet kent, in gewone taal.
 
-Omvang: hoogstens 1.500 woorden bij diepgang 'snel' en 2.500 bij 'grondig'. Koppen en de bronnenlijst tellen niet mee. Past het niet, kort dan in op wat het minst bijdraagt aan het antwoord en noem in onderdeel 7 wat je hebt weggelaten.
+Omvang: hoogstens 1.500 woorden bij diepgang 'snel' en 2.500 bij 'grondig'. Koppen, onderdeel 5 en de bronnenlijst tellen niet mee. Past het niet, kort dan in op wat het minst bijdraagt aan het antwoord en noem in onderdeel 7 wat je hebt weggelaten.
 
 ## 1. Antwoord in het kort
 
@@ -26,6 +26,10 @@ Per bevinding:
 - de bevinding in één of twee zinnen;
 - het label voor de zekerheid uit onderzoeksregels.md;
 - de bron als nummer uit je bronnenlijst. Heb je de bron zelf gelezen, noem dan ook de vindplaats: artikel, paragraaf of pagina. Bij een zoekresultaat volstaat het nummer.
+
+Vraagt je eigen instructie om iets waar dit format geen onderdeel voor heeft, zoals varianten van invoering of te verwachten reacties, zet het dan als genummerde bevindingen onder een eigen tussenkop in onderdeel 2.
+
+Toetste je een stelling uit de onderzoeksopdracht, wijd er dan een eigen bevinding aan: houdbaar, houdbaar onder voorwaarden of niet houdbaar, en waarom.
 
 ## 3. Beoordeling per optie
 
@@ -59,4 +63,4 @@ Genummerd. Per bron: titel, uitgever, datum of versie, vindplaats (URL of kenmer
 
 ## Bij een losse vraag
 
-Gaat het om één gerichte vraag buiten een volledig onderzoek, lever dan alleen de onderdelen 1, 2, 6, 7 en 8, in hoogstens 500 woorden.
+Gaat het om één gerichte vraag buiten een volledig onderzoek, lever dan alleen de onderdelen 1, 2, 6, 7 en 8, en onderdeel 3 als de vraag opties noemt, in hoogstens 700 woorden.

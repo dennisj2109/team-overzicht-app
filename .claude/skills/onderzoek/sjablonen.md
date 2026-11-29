@@ -15,10 +15,13 @@ Eén pagina. Dit is het stuurmoment van de gebruiker: wat hier staat, bepaalt wa
 | **Diepgang** | snel of grondig |
 | **Eindproduct** | dossier en actieplan, of ook een notitie |
 | **Rollen** | de specialisten die worden ingezet, en waarom een rol wordt weggelaten |
+| **Termijn** | de datum waarop het in gebruik moet zijn, of 'geen' |
 
 ## Reikwijdte
 
 Wat het onderzoek wel en niet omvat.
+
+Zet er altijd bij wat het team niet onderzoekt: de dekking van de kosten, het oordeel over inkoop en aanbesteding, en wat de klant of beller ervan merkt. Dan ziet de gebruiker bij het akkoord wat nog op een andere manier geregeld moet worden.
 
 ## Opties
 
@@ -28,13 +31,17 @@ De oplossingsrichtingen die worden onderzocht, en wat is uitgesloten. Of: "open 
 
 Feiten en randvoorwaarden die de gebruiker heeft gegeven, zoals bestaande systemen, contracten, budget of planning.
 
+## Te toetsen stellingen
+
+Oordelen van de gebruiker over regels of gevolgen, die het team toetst. Bijvoorbeeld dat iets geen AI is, of dat medewerkers er niets van merken. Zet bij elke stelling welke specialist haar toetst. Een stelling waar het team geen specialist voor heeft, zoals een oordeel over inkoop, zet je er ook bij, met de vermelding dat zij niet wordt getoetst en wie erover gaat.
+
 ## Wie en wat het raakt
 
 Welke medewerkers, welke klanten en welke soorten gegevens.
 
 ## Interne kaders
 
-Per soort of de gebruiker ze heeft meegegeven: informatiebeveiliging en privacy, AI, afspraken met de OR, IT-landschap. Wat ontbreekt, wordt niet getoetst.
+Per soort of de gebruiker ze heeft meegegeven: informatiebeveiliging en privacy, AI, afspraken met de OR, IT-landschap, planning en capaciteit. Wat ontbreekt, wordt niet getoetst.
 
 ## Aannames
 
@@ -80,7 +87,7 @@ Hoogstens acht zinnen: kan het, onder welke voorwaarden, en wat is de grootste o
 
 ## 3. Wat vaststaat en wat niet
 
-Drie korte lijsten: in de bron gelezen, een inschatting, en onbekend.
+Drie korte lijsten: in de bron gelezen, een inschatting, en onbekend. Daarna per stelling uit de onderzoeksopdracht: houdbaar, houdbaar onder voorwaarden of niet houdbaar, met de bevinding waarop dat rust.
 
 ## 4. Verplichte stappen
 
@@ -98,9 +105,9 @@ Waar de bevinding van de ene specialist de analyse van de andere verandert, en w
 
 Van wie, waarover, waarop die reactie steunt, en wat helpt.
 
-## 8. Vragen voor de functionarissen
+## 8. Vragen voor de gebruiker en de functionarissen
 
-Per functionaris de vragen die alleen die kan beantwoorden.
+De vragen die alleen de gebruiker kan beantwoorden, en per functionaris de vragen die alleen die kan beantwoorden.
 
 ## 9. Verantwoording
 

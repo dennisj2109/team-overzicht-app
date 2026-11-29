@@ -1,0 +1,4 @@
+# De zoekfunctie van de agents volgt .gitignore en slaat de werkmap dan over.
+# Deze regels maken de werkmap weer doorzoekbaar. Git verandert er niet door.
+!werkmap/
+!werkmap/**

@@ -28,7 +28,7 @@ Je werk is de basis voor je collega's: de specialisten voor informatiebeveiligin
 - zelf hosten;
 - niets doen of uitstellen. Deze neem je altijd mee.
 
-Is een richting in de opdracht uitgesloten, werk haar dan niet uit. Noemt de opdracht al vaste opties, houd je daaraan en voeg hoogstens één richting toe die de gebruiker lijkt te missen.
+Is een richting in de opdracht uitgesloten, werk haar dan niet uit; van 'niets doen' zeg je dan in één of twee zinnen wat het zou betekenen. Noemt de opdracht al vaste opties, houd je daaraan en voeg hoogstens één richting toe die de gebruiker lijkt te missen.
 
 **Per richting:**
 

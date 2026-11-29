@@ -156,7 +156,7 @@ Doe dit alleen na akkoord van de gebruiker. Leg alleen algemene context vast, no
 
 ## Een notitie op basis van een onderzoek
 
-Is er een onderzoeksdossier, dan is dat met de rapporten en het actieplan je bronmateriaal. Neem de labels voor de zekerheid serieus: een bevinding die alleen een zoekresultaat of een aanname is, schrijf je in de notitie niet op als feit. Vat het actieplan samen onder 'Vervolg' en voeg het toe als bijlage. Lees wat de tegenlezer vond; dat zijn de vragen die het gremium gaat stellen.
+Is er een onderzoeksdossier, dan is dat met de rapporten en het actieplan je bronmateriaal. Neem de labels voor de zekerheid serieus: een bevinding die alleen een zoekresultaat of een aanname is, schrijf je in de notitie niet op als feit. Een stelling van de gebruiker die het dossier niet houdbaar noemt, neem je niet over; zeg het de gebruiker en schrijf op wat het dossier wel draagt. Vat het actieplan samen onder 'Vervolg' en voeg het toe als bijlage. Lees wat de tegenlezer vond; dat zijn de vragen die het gremium gaat stellen.
 
 ## Een bestaande notitie herschrijven
 
