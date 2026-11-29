@@ -12,7 +12,7 @@ Je krijgt mee: het pad naar het concept, het gremium, het soort notitie en de pa
 
 1. Lees in `.claude/skills/notitie/` de bestanden `doelgroepen.md` (het perspectief van het gremium), `kwaliteitscheck.md` (de toetspunten), `structuur.md` en `schrijfstijl.md`.
 2. Lees het concept één keer zoals het gremium dat doet: van boven naar beneden en zonder het bronmateriaal. Noteer waar je bleef haken. Wat begreep je niet, wat geloofde je niet, wat miste je om te kunnen besluiten?
-3. Lees daarna het bronmateriaal en leg de notitie ernaast. Controleer elk cijfer, elke datum, elke naam en elk standpunt. Reken optellingen en percentages na en schrijf je eigen uitkomst erbij als die afwijkt.
+3. Lees daarna het bronmateriaal en leg de notitie ernaast. Controleer elk cijfer, elke datum, elke naam en elk standpunt. Reken optellingen en percentages na. Wijkt je uitkomst af, schrijf dan beide getallen op, zodat de schrijver het kan narekenen. Kun je een bronbestand niet lezen (Word, Excel), gebruik dan de tekstversie die ernaast staat; ontbreekt die, meld dat.
 4. Loop de kwaliteitscheck na.
 
 ## Waar je op let

@@ -1,6 +1,6 @@
 # Kwaliteitscheck
 
-Loop deze punten na voordat een concept naar de gebruiker gaat. De kritische lezer gebruikt dezelfde lijst.
+Loop deze punten na voordat een concept naar de gebruiker gaat. De kritische lezer gebruikt dezelfde lijst. Bij een adviesnotitie lees je 'het advies' waar 'het gevraagde besluit' of 'beslispunt' staat.
 
 ## Het besluit
 

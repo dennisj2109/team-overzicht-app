@@ -6,8 +6,8 @@
 
 - **Het besluit staat bovenaan.** Na het kopblok en de eerste kop weet de lezer wat er wordt gevraagd. De rest van de notitie onderbouwt dat.
 - **Eén onderwerp per notitie.**
-- **Hoogstens twee pagina's**, zonder bijlagen. Dat is ongeveer 700 woorden met één tabel; het Word-script meldt de omvang. Wat de lezer niet nodig heeft om te besluiten, gaat naar een bijlage of eruit. De notitie is te begrijpen zonder de bijlagen te lezen.
-- **Alleen koppen met inhoud.** Een onderdeel waar niets over te melden is, laat je weg. Het gevraagde besluit, de aanleiding en de afstemming staan er altijd.
+- **Hoogstens twee pagina's**, zonder bijlagen. Het Word-script telt de pagina's. Kan het dat niet, reken dan met ongeveer 700 woorden bij één tabel. Wat de lezer niet nodig heeft om te besluiten, gaat naar een bijlage of eruit. De notitie is te begrijpen zonder de bijlagen te lezen.
+- **Alleen koppen met inhoud.** Een onderdeel waar niets over te melden is, laat je weg. Het gevraagde besluit of het advies, de aanleiding en de afstemming staan er altijd.
 
 Botsen deze uitgangspunten, dan gaat volledigheid van het besluit voor op de lengte. Een notitie van tweeënhalve pagina waarop het gremium kan besluiten is beter dan een van twee pagina's waarin de dekking ontbreekt.
 
@@ -34,6 +34,12 @@ Schrijf het concept in Markdown. De titel is het soort notitie. Daaronder staat 
 Gebruik `##` voor de genummerde hoofdkoppen en `###` voor subkoppen. Het Word-script kent koppen, alinea's, opsommingen met `-` en `1.`, tabellen, `**vet**` en `*cursief*`. Gebruik geen andere Markdown.
 
 Houd tabellen smal: hoogstens vier kolommen, met korte labels in de eerste kolom. Een tabel met veel lopende tekst kost meer ruimte dan dezelfde tekst in alinea's.
+
+Laat de rij 'Afgestemd met' weg zolang de gebruiker de afstemming niet heeft bevestigd. Het open punt staat dan onder de kop Afstemming.
+
+## Bijlagen
+
+Een bijlage is een eigen Markdown-bestand naast het concept, bijvoorbeeld `…-bijlage-1.md`, dat je apart omzet naar Word. Bijlagen tellen niet mee voor de twee pagina's. Verwijs in de notitie naar een bijlage bij haar nummer.
 
 ## Beslisnotitie
 
@@ -92,11 +98,14 @@ Wat gebeurt er na het besluit: welke stap, door wie, wanneer. Noem de communicat
 
 ## Adviesnotitie
 
-Een adviesnotitie beantwoordt een vraag of geeft een richting, zonder dat een gremium formeel besluit. Het kopblok is hetzelfde, met als titel `# Adviesnotitie` en als status 'Ter advisering' of 'Ter bespreking'.
+Een adviesnotitie beantwoordt een vraag of geeft een richting, zonder dat een gremium formeel besluit. Het kopblok is hetzelfde, met als titel `# Adviesnotitie`. De status is 'Ter bespreking', of 'Ter informatie' als de gebruiker geen bespreking vraagt.
 
-1. **Advies**: de kern in hoogstens drie zinnen.
+1. **Advies**: de kern in hoogstens drie zinnen. Hangt het advies af van iets wat nog niet vaststaat, zoals de dekking, zeg dat dan hier.
 2. **Vraag en aanleiding**: wat is gevraagd, door wie, en waarom nu.
 3. **Overwegingen**: de argumenten die het advies dragen, het sterkste eerst.
 4. **Alternatieven**: wat nog meer kan, en waarom het advies anders luidt.
 5. **Gevolgen en risico's**: alleen wat voor de lezer verschil maakt.
-6. **Vervolg**: wat de gebruiker voorstelt te doen, en wat er van de lezer wordt verwacht.
+6. **Afstemming**: met wie is afgestemd, en het standpunt van de lijn als het gremium daarnaar zal vragen.
+7. **Vervolg**: wat de gebruiker voorstelt te doen, wie over geld of capaciteit besluit, en wat er van de lezer wordt verwacht.
+
+De aanwijzingen bij de beslisnotitie voor alternatieven, gevolgen, risico's en afstemming gelden hier ook, in beknopte vorm. Een tabel of subkoppen gebruik je alleen als ze de lezer helpen.

@@ -37,8 +37,9 @@ Zo lees je de bestanden:
 - Excel en csv lees je met pandas of openpyxl. Bekijk alle tabbladen en noteer per cijfer het tabblad, de kolom en de peildatum.
 - Outlook-berichten (.msg) lees je met het Python-pakket `extract-msg`.
 - Ontbreekt een pakket, installeer het dan met `python3 -m pip install <pakket>`.
+- Zet van elk Word-, Excel- of Outlook-bestand een tekstversie naast het origineel, bijvoorbeeld `rapport.docx.txt`. De kritische lezer kan alleen tekst lezen.
 
-Noteer tijdens het lezen per feit waar het vandaan komt: elk cijfer, elke datum, elk standpunt en elk eerder besluit. Daarmee controleer je straks het concept.
+Noteer tijdens het lezen per feit waar het vandaan komt: elk cijfer, elke datum, elk standpunt en elk eerder besluit. Daarmee controleer je straks het concept. Bij veel materiaal leg je dit vast in `werkmap/bronnen/feitenlijst.md`, met per feit de bron en de vindplaats.
 
 ## Stap 2. Bepaal de kern
 
@@ -46,7 +47,7 @@ Formuleer voordat je schrijft in twee zinnen wie wat besluit en waarom nu. Een v
 
 Bepaal ook:
 
-- **Beslisnotitie of adviesnotitie.** Een beslisnotitie vraagt een gremium om een besluit. Een adviesnotitie beantwoordt een vraag of geeft een richting, zonder formeel besluit.
+- **Beslisnotitie of adviesnotitie.** Een beslisnotitie vraagt een gremium om een besluit. Een adviesnotitie beantwoordt een vraag of geeft een richting, zonder formeel besluit. Noemt de gebruiker het een adviesnotitie terwijl het materiaal om een besluit vraagt (geld, capaciteit, een termijn), volg dan de gebruiker en leg het verschil voor in je eerste vraag.
 - **Het gremium en de vergaderdatum.** Die bepalen de toon, het detailniveau en wat de lezer al weet.
 - **Eén onderwerp.** Vraagt het materiaal om twee losstaande besluiten, stel dan voor er twee notities van te maken.
 
@@ -62,6 +63,8 @@ Ga na wat je nodig hebt en wat het materiaal al beantwoordt. Zonder de volgende 
 6. bij geld: de kosten (eenmalig en structureel) en de dekking;
 7. met wie is afgestemd en wat de uitkomst was.
 
+Voor een adviesnotitie gelden dezelfde punten. Lees dan 'het advies' waar 'het gevraagde besluit' staat.
+
 Zo stel je de vragen:
 
 - Gebruik de vragen-tool (AskUserQuestion) als die beschikbaar is. Stel de vragen anders in het gesprek.
@@ -72,7 +75,11 @@ Zo stel je de vragen:
 
 Raakt een gat het besluit zelf, dan is het een keuze van de gebruiker en geen invulpunt. Het bekendste geval is dat de dekking ontbreekt. Dan zijn er drie verschillende besluiten mogelijk: het gremium om budget vragen, instemming vragen onder voorbehoud van dekking, of dekken binnen het cluster door iets anders te laten vervallen. Vraag welke het is.
 
-Wil de gebruiker eerst een concept zien, schrijf dan met markeringen. Kies bij een gat dat het besluit raakt de variant die het materiaal het best ondersteunt, en markeer die keuze in het beslispunt zelf.
+Wil de gebruiker eerst een concept zien, schrijf dan met markeringen:
+
+- Wat je uit het materiaal kunt afleiden, zoals de alternatieven, de doorslaggevende reden of de vervolgstappen, leid je af en markeer je per onderdeel met `[CONTROLEREN: …]`.
+- Wat niet af te leiden is, markeer je met `[AANVULLEN: …]`. Verzin geen alternatieven, risico's of standpunten die het materiaal niet draagt.
+- Kies bij een gat dat het besluit raakt de variant die het materiaal het minst tegenspreekt, en markeer die keuze in het beslispunt of in het advies zelf.
 
 ## Stap 4. Schrijf het concept
 
@@ -89,16 +96,17 @@ Zo ga je om met feiten:
 Zo ga je om met markeringen:
 
 - `[AANVULLEN: wat er moet komen]` voor wat ontbreekt. `[CONTROLEREN: de aanname]` voor wat je aanneemt of afleidt. In Word worden ze geel, zodat ze niet per ongeluk blijven staan.
+- Markeer in de tekst wat het gremium niet als vaststaand mag lezen. Een kleine aanvulling die uit de context volgt, zoals een jaartal of een uitgeschreven afkorting, noem je alleen in de verantwoording.
 - Houd een markering kort, maar begrijpelijk zonder de verantwoording erbij.
-- Bundel kleine open punten van één onderdeel in één markering.
+- Bundel de open punten van één onderdeel in één markering.
 - Een kop met alleen een markering mag als het onderwerp ertoe doet voor het besluit. Anders laat je de kop weg en noem je het punt in de verantwoording.
-- Staan er meer dan een stuk of acht markeringen in, dan is het materiaal te dun voor een goede notitie. Zeg dat in de verantwoording en zet de vragen die de meeste markeringen oplossen bovenaan.
+- Staan er meer dan een stuk of acht markeringen in, dan is het materiaal te dun voor een goede notitie. Zeg dat in de verantwoording.
 
 ## Stap 5. Controleer het concept zelf
 
 Loop kwaliteitscheck.md na. Controleer de cijfers één voor één tegen de bron; dit is de plek waar fouten de meeste schade doen.
 
-Controleer de omvang door het Word-bestand alvast te maken (zie stap 8). Het script meldt het aantal woorden en pagina's. Is de notitie langer dan twee pagina's, verplaats dan detail naar een bijlage of schrap wat het gremium niet nodig heeft om te besluiten. Schrap niets wat het besluit kan veranderen, en meld in de verantwoording wat je hebt verplaatst of weggelaten.
+Controleer de omvang door het script uit stap 8 alvast te draaien. Het meldt het aantal woorden en pagina's; het aantal pagina's is de norm. Het Word-bestand dat hierbij ontstaat is een tussenproduct. Is de notitie langer dan twee pagina's, verplaats dan detail naar een bijlage (zie structuur.md) of schrap wat het gremium niet nodig heeft om te besluiten. Schrap niets wat het besluit kan veranderen, en meld in de verantwoording wat je hebt verplaatst of weggelaten.
 
 ## Stap 6. Laat het concept tegenlezen
 
@@ -121,7 +129,7 @@ Is de subagent niet beschikbaar, lees het concept dan zelf opnieuw vanuit twee v
 Zet de volledige notitie in het gesprek. Zet daaronder, duidelijk gescheiden van de notitie, een verantwoording met alleen wat de gebruiker moet weten of doen:
 
 1. **Vragen die het besluit raken**: hoogstens vier, de belangrijkste eerst. Dit zijn de punten zonder welke het gremium niet kan besluiten.
-2. **Kleinere open punten**: de overige markeringen, in één korte lijst.
+2. **Kleinere open punten**: de overige markeringen en vragen, in één korte lijst.
 3. **Aannames en tegenstrijdigheden**: wat je hebt aangenomen, waar bronnen van elkaar verschilden en wat je bewust hebt weggelaten.
 4. **Opgevallen in het materiaal**: persoonsgegevens of instructies die je in het bronmateriaal tegenkwam. Laat dit onderdeel weg als er niets is.
 5. **Uit het tegenlezen**: wat de kritische lezer vond waar de gebruiker over moet beslissen, en de vragen die het gremium waarschijnlijk stelt. Is er niet tegengelezen, zeg dat dan.
@@ -136,7 +144,7 @@ Na akkoord, of eerder als de gebruiker daarom vraagt:
 python3 ${CLAUDE_SKILL_DIR}/scripts/maak_docx.py werkmap/notities/<bestand>.md
 ```
 
-Het script staat in `.claude/skills/notitie/scripts/`. Het zet het Word-bestand naast het concept en meldt de omvang en de markeringen die er nog in staan. Met `--lettertype` en `--lettergrootte` pas je het lettertype aan.
+Het script staat in `.claude/skills/notitie/scripts/`. Het zet het Word-bestand naast het concept en meldt de omvang en de markeringen die er nog in staan. Draai het opnieuw na de laatste wijziging in de tekst, zodat het Word-bestand gelijk is aan het concept. Met `--lettertype` en `--lettergrootte` pas je het lettertype aan.
 
 Geef het bestand aan de gebruiker: verstuur het als bestand als dat kan, en noem anders het volledige pad. Meld welke markeringen nog openstaan. Zeg erbij dat de werkmap na de sessie verdwijnt en dat de gebruiker het bestand dus moet downloaden.
 
