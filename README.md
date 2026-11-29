@@ -1,53 +1,91 @@
-# Notitie-agent Cluster Leider Kanalen
+# Onderzoeks- en notitie-agent Cluster Leider Kanalen
 
-Een schrijfagent voor Claude Code. De agent schrijft beslis- en adviesnotities namens de Cluster Leider Kanalen bij UWV, voor het MT van de directie, de Raad van Bestuur en stuurgroepen of portfolioboards.
+Een team van agents voor Claude Code, voor de Cluster Leider Kanalen bij UWV. Het team doet twee dingen:
 
-## Zo gebruik je de agent
+- **Onderzoek**: drie specialisten zoeken een vraag uit op techniek, op informatiebeveiliging en privacy, en op de gevolgen voor medewerkers en de ondernemingsraad.
+- **Notities**: een schrijfagent maakt er een beslis- of adviesnotitie van voor het MT, de Raad van Bestuur of een stuurgroep.
 
-1. Open een sessie in deze repository in Claude Code (web, desktop of mobiel).
-2. Typ `/notitie` met je steekwoorden, of vraag het in gewone woorden: "Schrijf een beslisnotitie voor het MT over …".
-3. Stuur mee wat je hebt: een transcriptie of aantekeningen van een overleg, e-mails, documenten, cijfers of een schermafdruk van een dashboard. Plakken in het gesprek kan ook.
-4. De agent leest alles, stelt hoogstens een paar gerichte vragen en schrijft een concept.
-5. Je krijgt het concept in het gesprek, met een korte verantwoording: wat nog openstaat, wat is aangenomen en welke vragen het gremium waarschijnlijk stelt.
-6. Na je akkoord maakt de agent een Word-bestand. Download het voordat je de sessie sluit; de werkmap wordt niet bewaard.
+## Voordat je begint: de juiste omgeving
 
-## Wat je van de agent mag verwachten
+Start sessies voor deze repository in de omgeving **team-overzicht-app**. In die omgeving mogen de agents zestien officiële sites openen (wetgeving, Staatscourant, Rijksoverheid, de Autoriteit Persoonsgegevens, het NCSC, de SER en EU-bronnen). In de omgeving 'Default' kunnen ze alleen zoeken en de bronnen zelf niet lezen.
 
-- **De agent verzint niets.** Cijfers, namen, data en standpunten komen uit wat jij aanlevert. Wat ontbreekt staat als `[AANVULLEN: …]` in de tekst en wat is aangenomen als `[CONTROLEREN: …]`. In Word zijn die markeringen geel.
+## Een vraag laten onderzoeken
+
+1. Typ `/onderzoek` met je vraag in een of twee zinnen. Bijvoorbeeld: "Kunnen we klantgesprekken automatisch laten samenvatten voor onze medewerkers?"
+2. Stuur mee wat je hebt, vooral interne kaders: beveiligings- en privacybeleid, AI-kaders, afspraken met de ondernemingsraad, een overzicht van het IT-landschap. Zonder die kaders toetsen de agents alleen aan openbare regels.
+3. De regisseur stelt je een paar aanklikbare vragen: welk besluit het onderzoek moet dienen, welke opties op tafel liggen, wie en wat het raakt, en hoe diep het moet.
+4. Je krijgt een onderzoeksopdracht van één pagina. **Dit is je stuurmoment**: wat daar staat, bepaalt wat er wordt onderzocht.
+5. Na de technische verkenning kies je één keer welke opties worden uitgewerkt. Had je de opties vooraf al vastgelegd, dan vervalt deze stap.
+6. Daarna werkt het team zelfstandig door. Je krijgt een dossier als Word-bestand, en een notitie als je daarom hebt gevraagd.
+
+Voor een losse vraag hoeft niet het hele proces te draaien. Vraag bijvoorbeeld: "Leg aan de HR-specialist voor: heeft de ondernemingsraad instemmingsrecht als we gesprekken gaan opnemen?"
+
+### Het team
+
+| Agent | Wat die doet |
+|---|---|
+| Regisseur (het gesprek met jou) | Interviewt je, schrijft de onderzoeksopdracht, stuurt de specialisten aan en stelt het dossier samen |
+| `it-onderzoeker` | Oplossingsrichtingen, techniek, welke gegevens waarheen gaan, afhankelijkheden |
+| `beveiliging-privacy-analist` | Wat mag, onder welke voorwaarden, en welke stappen verplicht zijn |
+| `hr-or-analist` | Gevolgen voor medewerkers, rechten van de ondernemingsraad, te verwachten reacties en hoe daarop in te spelen |
+| `bronnencontroleur` | Gaat na of de beweringen waar het antwoord op rust, echt in de bronnen staan |
+
+De agents spreken elkaar niet rechtstreeks. Elke specialist schrijft een rapport in een vast format; dat rapport is de overdracht aan de anderen. De volgorde is: eerst techniek, omdat de andere twee afhangen van welke opties er zijn.
+
+### Wat je van een onderzoek mag verwachten
+
+- **Elke bevinding heeft een bron en een label.** `[bron]` betekent dat de agent het zelf in de bron heeft gelezen, `[zoekresultaat]` dat hij het alleen in een zoekresultaat zag, `[eigen kennis]` dat het niet is nagegaan.
+- **De agents zoeken de actuele stand op.** Regels over AI, privacy en beveiliging veranderen snel; wat een model uit zichzelf weet, kan verouderd zijn.
+- **Zoekopdrachten bevatten geen interne informatie.** De agents zoeken op het algemene vraagstuk, nooit op plannen, cijfers of namen uit jouw materiaal.
+- **Een onderzoek bereidt voor.** Het is geen juridisch advies, geen DPIA en geen risicoanalyse, en het vervangt de CISO, de functionaris gegevensbescherming, HR en het overleg met de ondernemingsraad niet. Het levert wel de vragen die je hun moet stellen.
+- **Waar de ondernemingsraad een recht heeft, zegt de agent dat.** Hij adviseert hoe je dat traject goed doorloopt, niet hoe je eromheen komt.
+- **Het kost tijd en gebruik.** Een onderzoek is meerdere agents die veel bronnen lezen. Kies 'snel' voor een eerste beeld en 'grondig' als er een besluit op moet volgen.
+
+### Wat de agents niet kunnen lezen
+
+- **wetten.overheid.nl en EUR-Lex** controleren of er een echte browser tegenover zit. De agents omzeilen dat niet en halen wetteksten uit de gekoppelde juridische databron.
+- **Sites van leveranciers, vakbonden en vakbladen** staan niet op de lijst. Wat daar staat, zien de agents alleen als zoekresultaat. Speelt er een concreet product, dan kan de site van die leverancier aan de omgeving worden toegevoegd.
+
+## Een notitie laten schrijven
+
+1. Typ `/notitie` met je steekwoorden, of vraag het in gewone woorden: "Schrijf een beslisnotitie voor het MT over …".
+2. Stuur mee wat je hebt: een transcriptie of aantekeningen van een overleg, e-mails, documenten, cijfers, een schermafdruk van een dashboard, of een onderzoeksdossier.
+3. De agent leest alles, stelt hoogstens een paar gerichte vragen en schrijft een concept.
+4. Je krijgt het concept in het gesprek, met een korte verantwoording: wat nog openstaat, wat is aangenomen en welke vragen het gremium waarschijnlijk stelt.
+5. Na je akkoord maakt de agent een Word-bestand.
+
+Wat je van de schrijfagent mag verwachten:
+
+- **De agent verzint niets.** Wat ontbreekt staat als `[AANVULLEN: …]` in de tekst en wat is aangenomen als `[CONTROLEREN: …]`. In Word zijn die markeringen geel.
 - **De agent vraagt door** als het gevraagde besluit, de aanleiding, de alternatieven, de dekking of de afstemming ontbreken.
-- **Een kritische lezer leest mee.** Voordat je het concept krijgt, leest een tweede agent het zoals een lid van het gremium dat doet en controleert de cijfers tegen je bronnen.
-- **De agent kan om toestemming vragen** om een bestand te lezen of iets na te rekenen. Dat hoort erbij: cijfers worden nagerekend in plaats van geschat.
-- **De agent kent UWV niet van binnen.** Wat niet in je materiaal of in `context/rol-en-cluster.md` staat, weet de agent niet. Je blijft zelf verantwoordelijk voor de inhoud van de notitie.
+- **Een kritische lezer leest mee**, zoals een lid van het gremium dat zou doen, en controleert de cijfers tegen je bronnen.
+- **De agent kent UWV niet van binnen.** Wat niet in je materiaal of in `context/rol-en-cluster.md` staat, weet de agent niet. Je blijft zelf verantwoordelijk voor de inhoud.
 
 ## De agent jouw stijl leren
 
-De opbouw en schrijfstijl zijn nu een voorstel op basis van wat gangbaar is voor bestuurlijke notities. Zo wordt het jouw stijl:
-
-1. Open een sessie en typ `/stijl-leren`.
-2. Stuur drie tot vijf eerdere notities mee, bij voorkeur voor verschillende gremia.
-3. De agent laat zien welke patronen hij ziet en vraagt je akkoord.
-4. Alleen het patroon wordt vastgelegd (opbouw, toon, vaste formuleringen). De voorbeelden zelf en hun inhoud worden niet bewaard.
+De opbouw en schrijfstijl van de notities zijn nu een voorstel op basis van wat gangbaar is. Typ `/stijl-leren` en stuur drie tot vijf eerdere notities mee. Alleen het patroon wordt vastgelegd; de voorbeelden zelf en hun inhoud worden niet bewaard.
 
 ## Context aanvullen
 
-In `context/rol-en-cluster.md` staat wat de agent over jouw rol, cluster en gremia weet. Hoe vollediger dat bestand, hoe minder de agent hoeft te vragen. Je kunt het zelf aanpassen of de agent vragen het bij te werken.
+In `context/rol-en-cluster.md` staat wat de agents over jouw rol, cluster en gremia weten. Hoe vollediger dat bestand, hoe minder ze hoeven te vragen.
 
 ## Wat staat waar
 
 | Plek | Inhoud |
 |---|---|
-| `CLAUDE.md` | De vaste regels van de agent |
+| `CLAUDE.md` | De vaste regels van het team |
 | `context/rol-en-cluster.md` | Jouw rol, het cluster, de gremia |
+| `.claude/skills/onderzoek/` | Werkwijze van de regisseur, onderzoeksregels, rapportformat, sjablonen |
 | `.claude/skills/notitie/` | Werkwijze, opbouw, schrijfstijl, doelgroepen, kwaliteitscheck, Word-script |
 | `.claude/skills/stijl-leren/` | Stijl afleiden uit voorbeelden |
-| `.claude/agents/kritische-lezer.md` | De tegenlezer |
-| `werkmap/` | Bronnen, voorbeelden en concepten van een sessie; komt niet op GitHub |
+| `.claude/agents/` | De vier specialisten en de kritische lezer |
+| `werkmap/` | Materiaal, dossiers en concepten van een sessie; komt niet op GitHub |
 
 Alle instructies zijn gewone tekstbestanden in het Nederlands. Je kunt ze lezen en aanpassen.
 
 ## Vertrouwelijkheid
 
-- Op GitHub staan alleen de instructies van de agent. Bronmateriaal, voorbeeldnotities, concepten en Word-bestanden staan in `werkmap/` en worden niet opgeslagen in de repository.
+- Op GitHub staan alleen de instructies. Materiaal, dossiers, concepten en Word-bestanden staan in `werkmap/` en verdwijnen na de sessie. Download wat je wilt bewaren.
 - Zet de repository op privé. De instructies bevatten jouw functie, een omschrijving van het cluster en later ook jouw schrijfstijl.
-- Lever geen gegevens van klanten of gevoelige gegevens over medewerkers aan. Een notitie heeft die niet nodig.
-- Ga na of het gebruik van deze agent past binnen de regels van UWV voor het verwerken van interne informatie in externe diensten.
+- Lever geen gegevens van klanten of gevoelige gegevens over medewerkers aan.
+- Ga na of het gebruik van deze agents past binnen de regels van UWV voor het verwerken van interne informatie in externe diensten. Dat weegt zwaarder nu je ook interne kaders meestuurt.
