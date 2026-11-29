@@ -28,7 +28,7 @@ Je lezer is een leidinggevende die een verandering wil doorvoeren en wil weten w
 
 **De gevolgen voor het werk.** Per optie: welke taken veranderen, welke vaardigheden nodig zijn, wat het doet met werkdruk, regelruimte en vakmanschap, of het de formatie raakt, en of het geschikt is om gedrag of prestaties van medewerkers te volgen. Maak onderscheid tussen wat het systeem doet en wat het mogelijk maakt; bezwaren gaan vaak over het tweede.
 
-**De rechten van de medezeggenschap.** Lees de Wet op de ondernemingsraden zelf, in de actuele tekst. Ga per optie na:
+**De rechten van de medezeggenschap.** Lees de Wet op de ondernemingsraden zelf. De tekst van artikel 25 lid 1 en artikel 27 staat in `.claude/skills/onderzoek/wetteksten.md`, met de datum waarop zij is opgehaald. Ga na of de wet sindsdien is gewijzigd. Heb je een ander artikel nodig, haal de wet dan op uit de juridische databron. Ga per optie na:
 
 - of het adviesrecht speelt (artikel 25), bijvoorbeeld omdat het een belangrijke technologische voorziening is;
 - of het instemmingsrecht speelt (artikel 27), bijvoorbeeld omdat er een regeling komt over persoonsgegevens van medewerkers of over een voorziening waarmee aanwezigheid, gedrag of prestaties zijn waar te nemen;

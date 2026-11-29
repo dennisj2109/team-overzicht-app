@@ -11,16 +11,22 @@ Zo bereik je de bronnen:
 | Soort bron | Hoe |
 |---|---|
 | EU-recht (AVG, AI-verordening) | De juridische databron, per artikel |
-| Nederlandse wetten | De juridische databron: zoek op de naam van de wet en haal de volledige tekst op. Meld de versiedatum die de bron geeft en ga met een zoekopdracht na of de wet daarna is gewijzigd |
+| Nederlandse wetten | De juridische databron, als volledige wettekst. Zie de aanwijzing hieronder |
 | Rechtspraak en besluiten van de Autoriteit Persoonsgegevens | De juridische databron |
 | Staatsblad, Staatscourant, Kamerstukken | zoek.officielebekendmakingen.nl |
-| Beleid en kaders van de overheid | rijksoverheid.nl, open.overheid.nl, digitaleoverheid.nl, ncsc.nl, autoriteitpersoonsgegevens.nl, algoritmes.overheid.nl, ser.nl |
+| Beleid en kaders van de overheid | rijksoverheid.nl, digitaleoverheid.nl, bio-overheid.nl, ncsc.nl, autoriteitpersoonsgegevens.nl, algoritmes.overheid.nl, ser.nl |
 | Europese toelichting | digital-strategy.ec.europa.eu, edpb.europa.eu |
-| Al het andere (leveranciers, vakbonden, vakpers) | Meestal alleen via zoekresultaten te zien, niet te openen |
+| Al het andere (leveranciers, vakbonden, vakpers) | Alleen als zoekresultaat te zien, niet te openen |
 
-Twee sites lukken niet en probeer je niet te forceren: wetten.overheid.nl en eur-lex.europa.eu controleren of er een echte browser tegenover zit. Omzeil die controle niet; gebruik de juridische databron.
+**Nederlandse wetten uit de juridische databron.** Zoek op de naam van de wet en haal de volledige tekst op. Reken op drie dingen:
 
-Lukt het openen van een bron niet, zeg dat dan in je rapport en label de bevinding als zoekresultaat.
+- De tekst is groot en wordt als bestand bewaard. Zoek daarin met Grep op een kenmerkende zinsnede en lees alleen het stuk dat je nodig hebt.
+- De tekst heeft geen artikelkoppen: leden en onderdelen staan er wel, artikelnummers niet. Bepaal het artikel aan de hand van de inhoud en van verwijzingen elders in de tekst ("als bedoeld in artikel 25, vijfde lid"), en zeg in je rapport dat je het zo hebt vastgesteld.
+- De bron geeft een versiedatum. Meld die, en ga met een zoekopdracht na of de wet daarna is gewijzigd.
+
+**Sites die niet lukken.** wetten.overheid.nl en eur-lex.europa.eu controleren of er een echte browser tegenover zit. Omzeil die controle niet; gebruik de juridische databron. Van open.overheid.nl is alleen een directe link naar een document te lezen, de site zelf niet.
+
+Lukt het openen van een bron niet, probeer het dan niet opnieuw. Zeg het in onderdeel 7 van je rapport en label de bevinding als zoekresultaat. Dat is geen falen van jouw kant: de lezer moet weten waar het antwoord op rust.
 
 ## 2. Zeg bij elke bevinding hoe zeker ze is
 
