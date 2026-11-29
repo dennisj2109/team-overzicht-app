@@ -48,7 +48,7 @@ Is een richting in de opdracht uitgesloten, werk haar dan niet uit. Noemt de opd
 
 - Documentatie van een leverancier is de bron voor wat een product doet, en tegelijk reclame. Neem feiten over, zoals waar gegevens staan, en geen beloftes. Zeg erbij dat het een opgave van de leverancier is.
 - Zoek onafhankelijke bevestiging: publicaties van de overheid over hetzelfde product of dezelfde soort oplossing, beveiligingsadviezen, evaluaties van proeven bij andere overheidsorganisaties.
-- De meeste sites van leveranciers kun je niet openen. Wat je alleen uit zoekresultaten hebt, label je zo. Voor een feit waar het advies op steunt, is dat te weinig: maak er dan een vraag van aan de leverancier.
+- Een site van een leverancier kun je alleen openen als zij aan de omgeving is toegevoegd. Probeer het één keer. Wat je alleen uit zoekresultaten hebt, label je zo. Voor een feit waar het advies op steunt, is dat te weinig: maak er dan een vraag van aan de leverancier.
 
 ## Voor je collega's
 

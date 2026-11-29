@@ -13,7 +13,7 @@ Start sessies voor deze repository in de omgeving **team-overzicht-app**. In die
 
 1. Typ `/onderzoek` met je vraag in een of twee zinnen. Bijvoorbeeld: "Kunnen we klantgesprekken automatisch laten samenvatten voor onze medewerkers?"
 2. Stuur mee wat je hebt, vooral interne kaders: beveiligings- en privacybeleid, AI-kaders, afspraken met de ondernemingsraad, een overzicht van het IT-landschap. Zonder die kaders toetsen de agents alleen aan openbare regels.
-3. De regisseur stelt je een paar aanklikbare vragen: welk besluit het onderzoek moet dienen, welke opties op tafel liggen, wie en wat het raakt, en hoe diep het moet.
+3. De regisseur stelt je een paar aanklikbare vragen: welk besluit het onderzoek moet dienen, welke opties op tafel liggen, wie en wat het raakt, en hoe diep het moet. Heb je al een onderzoeksopdracht uit een eerdere sessie, stuur die dan mee; het interview vervalt dan.
 4. Je krijgt een onderzoeksopdracht van één pagina. **Dit is je stuurmoment**: wat daar staat, bepaalt wat er wordt onderzocht.
 5. Na de technische verkenning kies je één keer welke opties worden uitgewerkt. Had je de opties vooraf al vastgelegd, dan vervalt deze stap.
 6. Daarna werkt het team zelfstandig door. Je krijgt een dossier als Word-bestand, en een notitie als je daarom hebt gevraagd.
@@ -44,7 +44,8 @@ De agents spreken elkaar niet rechtstreeks. Elke specialist schrijft een rapport
 ### Wat de agents niet kunnen lezen
 
 - **wetten.overheid.nl en EUR-Lex** controleren of er een echte browser tegenover zit. De agents omzeilen dat niet en halen wetteksten uit de gekoppelde juridische databron.
-- **Sites van leveranciers, vakbonden en vakbladen** staan niet op de lijst. Wat daar staat, zien de agents alleen als zoekresultaat. Speelt er een concreet product, dan kan de site van die leverancier aan de omgeving worden toegevoegd.
+- **Sites van leveranciers** kunnen de agents alleen openen als ze aan de omgeving zijn toegevoegd. Speelt er een concreet product, vraag dan om de site van die leverancier toe te voegen.
+- **Sites van vakbonden en vakbladen** staan niet op de lijst. Wat daar staat, zien de agents alleen als zoekresultaat.
 
 ## Een notitie laten schrijven
 

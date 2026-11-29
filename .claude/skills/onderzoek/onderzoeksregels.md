@@ -16,7 +16,8 @@ Zo bereik je de bronnen:
 | Staatsblad, Staatscourant, Kamerstukken | zoek.officielebekendmakingen.nl |
 | Beleid en kaders van de overheid | rijksoverheid.nl, digitaleoverheid.nl, bio-overheid.nl, ncsc.nl, autoriteitpersoonsgegevens.nl, algoritmes.overheid.nl, ser.nl |
 | Europese toelichting | digital-strategy.ec.europa.eu, edpb.europa.eu |
-| Al het andere (leveranciers, vakbonden, vakpers) | Alleen als zoekresultaat te zien, niet te openen |
+| Sites van leveranciers | Alleen te openen als ze aan de omgeving zijn toegevoegd. Probeer het één keer |
+| Al het andere (vakbonden, vakpers) | Alleen als zoekresultaat te zien, niet te openen |
 
 **Nederlandse wetten uit de juridische databron.** Zoek op de naam van de wet en haal de volledige tekst op. Reken op drie dingen:
 

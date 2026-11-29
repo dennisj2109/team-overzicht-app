@@ -45,6 +45,8 @@ Ga na welke interne kaders erbij zitten: informatiebeveiliging en privacy, AI, a
 
 ## Stap 2. Interview de gebruiker
 
+Levert de gebruiker een onderzoeksopdracht mee die al is vastgelegd, bijvoorbeeld uit een eerdere sessie, sla het interview dan over. Zet haar als `opdracht.md` in het dossier, zeg in drie zinnen wat je gaat doen en vraag alleen of zij nog klopt. Ga daarna verder bij stap 4.
+
 Dit is het moment waarop de gebruiker het onderzoek de goede kant op stuurt. Een onderzoek dat de verkeerde vraag beantwoordt, is duurder dan vijf minuten vragen.
 
 Stel in de eerste ronde, afgestemd op de vraag:
@@ -75,6 +77,8 @@ Na akkoord werk je zelfstandig door. Zie 'Zelfstandig doorwerken' hieronder.
 ## Stap 4. Technische verkenning
 
 Start de `it-onderzoeker` met een opdracht volgens sjablonen.md. Bewaar het rapport letterlijk als `1-techniek.md`.
+
+Kijk in onderdeel 7 van het rapport of de onderzoeker bronnen kon openen. Kon hij er geen enkele openen, dan rust alles op zoekresultaten. Bij diepgang 'grondig' is dat een reden om te onderbreken; zie 'Zelfstandig doorwerken'.
 
 ## Stap 5. Stuurmoment: welke opties worden uitgewerkt
 
@@ -147,7 +151,7 @@ Na het akkoord op de onderzoeksopdracht en de keuze in stap 5 vraag je de gebrui
 - Levert een specialist een onvolledig rapport, vraag hem dan één keer om aanvulling en ga daarna verder met wat er is.
 - Is de gebruiker weg als je klaar bent, verstuur de bestanden en geef een melding als dat kan.
 
-Onderbreek alleen als doorgaan zinloos is: de vraag blijkt op een onjuist uitgangspunt te rusten, een bevinding maakt alle opties onmogelijk, of het materiaal is niet te lezen. Zeg dan wat je vond en wat de gebruiker moet beslissen.
+Onderbreek alleen als doorgaan zinloos is: de vraag blijkt op een onjuist uitgangspunt te rusten, een bevinding maakt alle opties onmogelijk, het materiaal is niet te lezen, of bij een grondig onderzoek blijkt dat de specialisten geen enkele bron kunnen openen. Zeg dan wat je vond en wat de gebruiker moet beslissen.
 
 ## Losse vraag aan één specialist
 
