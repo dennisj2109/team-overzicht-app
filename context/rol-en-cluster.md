@@ -6,7 +6,8 @@ Zet hier alleen vaste context neer. Inhoud van notities, cijfers en vertrouwelij
 
 ## Rol
 
-- Functie: Cluster Leider Kanalen bij UWV. Gebruik deze schrijfwijze voor de functietitel in het kopblok.
+- Functie: directeur distributiekanalen bij UWV. De interne titel is clusterleider kanalen.
+- In het portefeuilleteam Digitaal neemt de gebruiker deel als directeur distributiekanalen. Vraag welke titel in het kopblok moet staan als dat niet uit het gremium volgt.
 - De notities worden geschreven namens de clusterleider, als adviseur van het gremium dat besluit.
 - Afzender in het kopblok: [AANVULLEN: zoals het in de notitie hoort te staan, bijvoorbeeld naam en functie]
 
@@ -27,6 +28,7 @@ Nog niet bekend:
 
 ## Voor wie de notities zijn
 
+- **Portefeuilleteam Digitaal**: het belangrijkste gremium voor akkoord op voorstellen over digitalisering en IT. De voorzitter is het lid van de Raad van Bestuur met IT in portefeuille. Verder nemen deel: de CIO, de CTO en de gebruiker zelf. Stukken waarover het team besluit, gaan soms door naar de Raad van Bestuur, maar niet altijd. [AANVULLEN: vergaderritme en aanlevertermijn voor stukken]
 - **MT van de directie**: [AANVULLEN: naam van het MT, vergaderritme, aanlevertermijn voor stukken]
 - **Raad van Bestuur**: [AANVULLEN: route naar de Raad van Bestuur, vormeisen, aanlevertermijn]
 - **Stuurgroepen en portfolioboards**: [AANVULLEN: welke gremia, en wat elk gremium besluit]
