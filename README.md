@@ -16,6 +16,7 @@ Een schrijfagent voor Claude Code. De agent schrijft beslis- en adviesnotities n
 - **De agent verzint niets.** Cijfers, namen, data en standpunten komen uit wat jij aanlevert. Wat ontbreekt staat als `[AANVULLEN: …]` in de tekst en wat is aangenomen als `[CONTROLEREN: …]`. In Word zijn die markeringen geel.
 - **De agent vraagt door** als het gevraagde besluit, de aanleiding, de alternatieven, de dekking of de afstemming ontbreken.
 - **Een kritische lezer leest mee.** Voordat je het concept krijgt, leest een tweede agent het zoals een lid van het gremium dat doet en controleert de cijfers tegen je bronnen.
+- **De agent kan om toestemming vragen** om een bestand te lezen of iets na te rekenen. Dat hoort erbij: cijfers worden nagerekend in plaats van geschat.
 - **De agent kent UWV niet van binnen.** Wat niet in je materiaal of in `context/rol-en-cluster.md` staat, weet de agent niet. Je blijft zelf verantwoordelijk voor de inhoud van de notitie.
 
 ## De agent jouw stijl leren

@@ -23,7 +23,10 @@ huisstijl, dan neemt de tekst de opmaak van dat sjabloon over.
 
 import argparse
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 try:
@@ -49,7 +52,7 @@ RE_KOP = re.compile(r"^(#{1,4})\s+(.+?)\s*#*\s*$")
 RE_LIJN = re.compile(r"^\s*([-*_])(?:\s*\1){2,}\s*$")
 RE_PUNT = re.compile(r"^(\s*)[-*+]\s+(.*)$")
 RE_NUMMER = re.compile(r"^(\s*)\d+[.)]\s+(.*)$")
-RE_TABELSCHEIDING = re.compile(r"^\s*\|?\s*:?-{2,}:?\s*(?:\|\s*:?-{2,}:?\s*)*\|?\s*$")
+RE_TABELSCHEIDING = re.compile(r"^\s*\|?\s*:?-+:?\s*(?:\|\s*:?-+:?\s*)*\|?\s*$")
 RE_MARKERING = re.compile(r"\[(?:AANVULLEN|CONTROLEREN)[^\]]*\]")
 RE_INLINE = re.compile(
     r"(?P<esc>\\[\\*_\[\]|`#>-])"
@@ -531,6 +534,49 @@ def bouw_document(blokken, lettertype, lettergrootte):
     return doc
 
 
+def tel_woorden(blokken):
+    stukken = []
+    for blok in blokken:
+        if blok["soort"] == "lijst":
+            stukken.extend(item["tekst"] for item in blok["items"])
+        elif blok["soort"] == "tabel":
+            stukken.extend(blok["kop"])
+            for rij in blok["rijen"]:
+                stukken.extend(rij)
+        else:
+            stukken.append(blok["tekst"])
+    return len(platte_tekst(" ".join(stukken)).split())
+
+
+def tel_paginas(docx_pad):
+    """Tel de pagina's in een weergave met LibreOffice. Geeft None als
+    LibreOffice ontbreekt of de weergave mislukt; de notitie is dan gewoon gemaakt."""
+    soffice = shutil.which("soffice") or shutil.which("libreoffice")
+    if not soffice:
+        return None
+    try:
+        with tempfile.TemporaryDirectory() as werkmap:
+            subprocess.run(
+                [
+                    soffice,
+                    f"-env:UserInstallation=file://{werkmap}/profiel",
+                    "--headless",
+                    "--convert-to",
+                    "pdf",
+                    "--outdir",
+                    werkmap,
+                    str(docx_pad),
+                ],
+                capture_output=True,
+                timeout=120,
+                check=True,
+            )
+            pdf = Path(werkmap) / (docx_pad.stem + ".pdf")
+            return len(re.findall(rb"/Type\s*/Page(?![a-zA-Z])", pdf.read_bytes())) or None
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
 def main():
     parser = argparse.ArgumentParser(description="Zet een notitie in Markdown om naar Word (.docx).")
     parser.add_argument("invoer", type=Path, help="Markdown-bestand met de notitie")
@@ -550,6 +596,14 @@ def main():
     uitvoer.parent.mkdir(parents=True, exist_ok=True)
     bouw_document(blokken, args.lettertype, args.lettergrootte).save(str(uitvoer))
     print(f"Word-document gemaakt: {uitvoer.resolve()}")
+
+    woorden = tel_woorden(blokken)
+    paginas = tel_paginas(uitvoer.resolve())
+    if paginas:
+        eenheid = "pagina" if paginas == 1 else "pagina's"
+        print(f"Omvang: {woorden} woorden, {paginas} {eenheid} (geteld met LibreOffice; in Word kan het enkele regels schelen)")
+    else:
+        print(f"Omvang: {woorden} woorden (pagina's niet geteld; tot ongeveer 700 woorden past op twee pagina's)")
 
     markeringen = RE_MARKERING.findall(tekst)
     if markeringen:

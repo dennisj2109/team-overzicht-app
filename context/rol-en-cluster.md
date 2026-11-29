@@ -6,7 +6,7 @@ Zet hier alleen vaste context neer. Inhoud van notities, cijfers en vertrouwelij
 
 ## Rol
 
-- Functie: Cluster Leider Kanalen bij UWV.
+- Functie: Cluster Leider Kanalen bij UWV. Gebruik deze schrijfwijze voor de functietitel in het kopblok.
 - De notities worden geschreven namens de clusterleider, als adviseur van het gremium dat besluit.
 - Afzender in het kopblok: [AANVULLEN: zoals het in de notitie hoort te staan, bijvoorbeeld naam en functie]
 

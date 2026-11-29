@@ -2,16 +2,18 @@
 
 > **Status: voorstel.** Deze stijl volgt de gangbare regels voor heldere bestuurlijke teksten. Ze is nog niet afgeleid uit notities van de gebruiker. Na `/stijl-leren` gaat de stijl uit de voorbeelden voor.
 
+De voorbeeldzinnen hieronder zijn verzonnen. Ze laten de vorm zien; neem er geen inhoud uit over.
+
 ## Toon en perspectief
 
 - Zakelijk, feitelijk en direct. De notitie adviseert en verkoopt niets: geen superlatieven, geen wervende taal.
 - Schrijf namens het cluster in de wij-vorm: "Wij adviseren …". Het gremium staat in de derde persoon: "Het MT wordt gevraagd …".
-- Wees stellig waar het kan en expliciet onzeker waar het moet. "De kosten bedragen € 180.000" als dat vaststaat. "De leverancier raamt de kosten op € 180.000; de offerte volgt in januari" als dat niet zo is. Stapel geen voorbehouden op elkaar ("zou mogelijk kunnen").
+- Wees stellig waar het kan en expliciet onzeker waar het moet. "De kosten bedragen € 250.000" als dat vaststaat. "De leverancier raamt de kosten op € 250.000; de offerte volgt in maart" als dat niet zo is. Stapel geen voorbehouden op elkaar ("zou mogelijk kunnen").
 
 ## Zinnen en alinea's
 
 - Schrijf actief, met een onderwerp dat iets doet: "Het team bouwt …" en niet "Er wordt gebouwd …". De lijdende vorm past alleen als niet uitmaakt wie het doet.
-- Eén boodschap per zin. Richtlijn: gemiddeld vijftien woorden, zelden meer dan vijfentwintig.
+- Eén boodschap per zin. Richtlijn: gemiddeld vijftien woorden, zelden meer dan vijfentwintig. Een beslispunt mag langer zijn als dat nodig is om het los leesbaar te houden.
 - Elke alinea begint met de kernzin. Wie alleen de eerste zinnen leest, kent de lijn van de notitie.
 - Alinea's van hoogstens zes regels.
 - Lopende tekst voor een redenering. Opsommingen alleen voor gelijksoortige punten: beslispunten, alternatieven, stappen. Een betoog in losse punten hakken verbergt het verband tussen de argumenten.
@@ -27,11 +29,11 @@
 
 ## Cijfers, bedragen en data
 
-- Bedragen: "€ 180.000", "€ 1,2 miljoen". Zeg erbij of het eenmalig of structureel (per jaar) is en over welk jaar het gaat. Noem inclusief of exclusief btw als dat verschil maakt.
-- Elk cijfer heeft een peildatum of periode: "In het derde kwartaal van 2026 wachtte 23% van de bellers langer dan vijf minuten." Noem de bron in de tekst als het gremium het cijfer in twijfel kan trekken.
-- Geef bij een percentage de grondslag: "23% van de 41.000 gesprekken" zegt meer dan "23%".
-- Niet nauwkeuriger dan de bron en niet nauwkeuriger dan nodig: "€ 1,2 miljoen" en niet "€ 1.187.340", tenzij het gremium een exact bedrag vaststelt.
-- Data voluit: "1 april 2027". Kwartalen als "het eerste kwartaal van 2027".
+- Bedragen: "€ 250.000", "€ 1,2 miljoen". Zeg erbij of het eenmalig of structureel (per jaar) is en over welk jaar het gaat. Noem inclusief of exclusief btw als dat verschil maakt.
+- Elk cijfer heeft een peildatum of periode: "In het eerste kwartaal van 2026 kwam 17% van de vragen via de chat binnen." Noem de bron in de tekst als het gremium het cijfer in twijfel kan trekken.
+- Geef bij een percentage de grondslag: "17% van de 30.000 vragen" zegt meer dan "17%".
+- Niet nauwkeuriger dan de bron en niet nauwkeuriger dan nodig: "€ 1,2 miljoen" en niet "€ 1.187.340", tenzij het gremium een exact bedrag vaststelt. Een afgerond getal moet kloppen met de bron.
+- Data voluit: "3 maart 2027". Kwartalen als "het eerste kwartaal van 2027".
 - Getallen tot twintig in letters in lopende tekst, behalve bij bedragen, percentages, eenheden en data.
 
 ## Opmaak

@@ -6,8 +6,10 @@
 
 - **Het besluit staat bovenaan.** Na het kopblok en de eerste kop weet de lezer wat er wordt gevraagd. De rest van de notitie onderbouwt dat.
 - **Eén onderwerp per notitie.**
-- **Hoogstens twee pagina's**, zonder bijlagen. Wat de lezer niet nodig heeft om te besluiten, gaat naar een bijlage of eruit. De notitie is te begrijpen zonder de bijlagen te lezen.
+- **Hoogstens twee pagina's**, zonder bijlagen. Dat is ongeveer 700 woorden met één tabel; het Word-script meldt de omvang. Wat de lezer niet nodig heeft om te besluiten, gaat naar een bijlage of eruit. De notitie is te begrijpen zonder de bijlagen te lezen.
 - **Alleen koppen met inhoud.** Een onderdeel waar niets over te melden is, laat je weg. Het gevraagde besluit, de aanleiding en de afstemming staan er altijd.
+
+Botsen deze uitgangspunten, dan gaat volledigheid van het besluit voor op de lengte. Een notitie van tweeënhalve pagina waarop het gremium kan besluiten is beter dan een van twee pagina's waarin de dekking ontbreekt.
 
 ## Markdown en kopblok
 
@@ -18,12 +20,12 @@ Schrijf het concept in Markdown. De titel is het soort notitie. Daaronder staat 
 
 | | |
 |---|---|
-| **Aan** | MT van de directie |
-| **Van** | afzender volgens context/rol-en-cluster.md |
-| **Datum** | 28 november 2026 |
+| **Aan** | de naam van het gremium, zoals de gebruiker of het materiaal die noemt |
+| **Van** | de afzender volgens context/rol-en-cluster.md |
+| **Datum** | de datum van vandaag, voluit geschreven |
 | **Onderwerp** | in hoogstens tien woorden, zonder afkortingen |
-| **Status** | Ter besluitvorming in de MT-vergadering van 8 december 2026 |
-| **Afgestemd met** | functies of afdelingen, geen losse namen |
+| **Status** | Ter besluitvorming in de vergadering van (gremium en datum) |
+| **Afgestemd met** | functies of afdelingen, geen namen van personen |
 | **Bijlagen** | genummerd, of 'Geen' |
 
 ## 1. Gevraagd besluit
@@ -31,17 +33,22 @@ Schrijf het concept in Markdown. De titel is het soort notitie. Daaronder staat 
 
 Gebruik `##` voor de genummerde hoofdkoppen en `###` voor subkoppen. Het Word-script kent koppen, alinea's, opsommingen met `-` en `1.`, tabellen, `**vet**` en `*cursief*`. Gebruik geen andere Markdown.
 
+Houd tabellen smal: hoogstens vier kolommen, met korte labels in de eerste kolom. Een tabel met veel lopende tekst kost meer ruimte dan dezelfde tekst in alinea's.
+
 ## Beslisnotitie
 
 ### 1. Gevraagd besluit
 
-Begin met "Het [gremium] wordt gevraagd:" en daaronder genummerde beslispunten. Elk punt begint met een werkwoord: "in te stemmen met …", "€ … beschikbaar te stellen uit … voor …", "opdracht te geven aan … om uiterlijk … te …", "kennis te nemen van …".
+Begin met "Het (gremium) wordt gevraagd:" en zet daaronder genummerde beslispunten. Elk punt maakt die zin af, met het werkwoord in de onbepaalde wijs: "in te stemmen met …", "(bedrag) beschikbaar te stellen uit (bron) voor (doel)", "opdracht te geven aan (wie) om uiterlijk (datum) …", "kennis te nemen van …".
 
 - Het gremium kan op elk punt ja of nee zeggen.
-- Elk punt is los leesbaar: wat, hoeveel, vanaf wanneer, door wie.
+- Elk punt is los leesbaar: wat, hoeveel, vanaf wanneer, door wie. Daarvoor mag een beslispunt langer zijn dan een gewone zin.
 - Besluiten en kennisnemen staan in aparte punten.
 - Hoogstens vijf punten. Zijn het er meer, dan zijn het waarschijnlijk twee notities.
 - Elk beslispunt wordt in de notitie onderbouwd. Omgekeerd staat er geen besluit verstopt in de lopende tekst.
+- Een aanname die het besluit zelf raakt, markeer je in het beslispunt en niet alleen in de toelichting.
+
+Ontbreekt de dekking, dan hangt het beslispunt af van wat de gebruiker wil vragen: budget van het gremium, instemming onder voorbehoud van dekking, of dekking binnen het cluster door iets anders te laten vervallen. Dat zijn drie verschillende besluiten. Vul er niet zelf een in zonder het te markeren.
 
 ### 2. Aanleiding
 
@@ -49,13 +56,13 @@ Waarom ligt dit nu voor, in drie tot vijf zinnen: wat is er gebeurd of wat veran
 
 ### 3. Advies en onderbouwing
 
-Het advies in één zin, gevolgd door de drie of vier argumenten die het dragen, het sterkste eerst. Onderbouw met feiten en cijfers uit het bronmateriaal. Houd uit elkaar wat een feit is, wat een inschatting is en wat het advies is.
+Het advies in één zin, gevolgd door de drie of vier argumenten die het dragen, het sterkste eerst. Onderbouw met feiten en cijfers uit het bronmateriaal. Houd uit elkaar wat een feit is, wat een inschatting is en wat het advies is. Zeg bij een inschatting van wie ze komt.
 
 ### 4. Alternatieven
 
 De alternatieven die werkelijk zijn overwogen, met 'niets doen' erbij en wat dat tot gevolg heeft. Per alternatief: wat het inhoudt, wat ervoor pleit, wat ertegen pleit en wat het kost. Beschrijf een afgewezen alternatief zoals een voorstander het zou doen; een stroman valt in de vergadering door de mand. Sluit af met waarom het geadviseerde alternatief de voorkeur heeft.
 
-Gebruik een tabel bij drie of meer alternatieven, of als je ze op dezelfde criteria vergelijkt.
+Gebruik een tabel bij drie of meer alternatieven, het geadviseerde meegerekend, of als je ze op dezelfde criteria vergelijkt.
 
 ### 5. Gevolgen
 
@@ -69,11 +76,15 @@ Alleen de subkoppen waar iets over te melden is:
 
 ### 6. Risico's en beheersmaatregelen
 
-De drie tot vijf risico's die er werkelijk toe doen, elk met gevolg, maatregel en wat er daarna overblijft. Geen risico's die bij elk project horen. Noem ook het risico van niet of later besluiten als dat speelt.
+Hoogstens vijf risico's die er werkelijk toe doen, elk met gevolg en maatregel. Geen risico's die bij elk project horen. Noem ook het risico van niet of later besluiten als dat speelt.
+
+Geeft het materiaal minder risico's of geen maatregelen, verzin ze dan niet. Noem wat er is, markeer wat ontbreekt en vraag de gebruiker of er meer speelt.
 
 ### 7. Afstemming
 
 Met wie is afgestemd en wat was de uitkomst. Benoem ook een afwijkend advies of bezwaar, met de reden. Een bezwaar dat de notitie verzwijgt, komt in de vergadering alsnog op tafel en kost dan meer.
+
+Is een standpunt alleen in een overleg uitgesproken en niet door de gebruiker bevestigd, beschrijf dan feitelijk wat er is gezegd en zet er `[CONTROLEREN: …]` bij.
 
 ### 8. Vervolg
 

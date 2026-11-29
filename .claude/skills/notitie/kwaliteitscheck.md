@@ -25,7 +25,7 @@ Loop deze punten na voordat een concept naar de gebruiker gaat. De kritische lez
 - Heeft elk cijfer een peildatum of periode, en elk bedrag de aanduiding eenmalig of structureel?
 - Is bij kosten de dekking genoemd?
 - Is hetzelfde cijfer overal in de notitie gelijk: in het beslispunt, in de tekst en in de tabel?
-- Staat bij elke aanname `[CONTROLEREN: …]` en bij elk gat `[AANVULLEN: …]`?
+- Staat bij elke aanname `[CONTROLEREN: …]` en bij elk gat `[AANVULLEN: …]`, en is een aanname die het besluit raakt in het beslispunt zelf gemarkeerd?
 
 ## De lezer
 
@@ -36,7 +36,7 @@ Loop deze punten na voordat een concept naar de gebruiker gaat. De kritische lez
 
 ## Vorm en taal
 
-- Hoogstens twee pagina's, één onderwerp, geen lege koppen?
+- Hoogstens twee pagina's (het Word-script meldt de omvang), één onderwerp, geen lege koppen?
 - Voldoet de tekst aan schrijfstijl.md: actieve zinnen, kernzin vooraan, concrete woorden?
 - Is de terminologie overal dezelfde?
 
