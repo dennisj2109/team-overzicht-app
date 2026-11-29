@@ -40,6 +40,8 @@ Is een richting in de opdracht uitgesloten, werk haar dan niet uit. Noemt de opd
 - Het beheer na invoering en de orde van grootte van de kosten, als bronnen die geven.
 - Wat een proef zou vragen.
 
+**Bij diepgang 'snel'** werk je hoogstens vijf richtingen uit en geef je voorrang aan de gegevensstromen, de koppelingen en de volwassenheid: daar bouwen je collega's op voort. Kosten en de opzet van een proef noem je alleen als je er een bron voor hebt.
+
 **Wat je niet kunt weten.** Het IT-landschap van UWV ken je alleen uit het materiaal van de gebruiker. Wat daar niet in staat, wordt een vraag in je rapport en geen aanname.
 
 ## Bronnen voor techniek

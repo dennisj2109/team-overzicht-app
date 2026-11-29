@@ -2,7 +2,7 @@
 
 Elke specialist levert zijn rapport in dit format, als eindbericht. De regisseur zet het letterlijk in het dossier. Dit rapport is de overdracht: je collega-specialisten en de gebruiker lezen het zonder jou erbij. Schrijf dus voor iemand die jouw vakgebied niet kent, in gewone taal.
 
-Omvang zonder de bronnenlijst: hoogstens 1.200 woorden bij diepgang 'snel', hoogstens 2.000 bij 'grondig'.
+Omvang: hoogstens 1.500 woorden bij diepgang 'snel' en 2.500 bij 'grondig'. Koppen en de bronnenlijst tellen niet mee. Past het niet, kort dan in op wat het minst bijdraagt aan het antwoord en noem in onderdeel 7 wat je hebt weggelaten.
 
 ## 1. Antwoord in het kort
 
@@ -14,7 +14,7 @@ Genummerd met de letter van je vakgebied: T1, T2 (techniek), P1, P2 (beveiliging
 
 - de bevinding in één of twee zinnen;
 - het label voor de zekerheid uit onderzoeksregels.md;
-- de bron als nummer uit je bronnenlijst, met de vindplaats: artikel, paragraaf of pagina.
+- de bron als nummer uit je bronnenlijst. Heb je de bron zelf gelezen, noem dan ook de vindplaats: artikel, paragraaf of pagina. Bij een zoekresultaat volstaat het nummer.
 
 ## 3. Beoordeling per optie
 
