@@ -34,6 +34,8 @@ Gebruik de adressen zoals ze hier staan, met www waar dat er staat. Alleen die s
 
 **De juridische databron heeft een daglimiet.** Weigert zij een aanvraag, probeer het dan niet opnieuw. Citeer de wet dan niet letterlijk, tenzij de tekst in `wetteksten.md` staat. Label wat je uit zoekresultaten hebt als zoekresultaat, zeg in onderdeel 7 van je rapport dat de databron niet beschikbaar was, en maak van het wetsartikel een vraag voor een jurist.
 
+**Heb je de juridische databron niet?** Zie je geen hulpmiddelen van de juridische databron, zeg dat dan in onderdeel 7 van je rapport. Citeer een wet dan alleen uit `wetteksten.md`, label de rest als zoekresultaat en noem de artikelen die je nodig had. De regisseur kan ze voor je ophalen.
+
 **Sites die niet lukken.** wetten.overheid.nl en eur-lex.europa.eu controleren of er een echte browser tegenover zit. Omzeil die controle niet; gebruik de juridische databron. Van open.overheid.nl is alleen een directe link naar een document te lezen, de site zelf niet.
 
 Lukt het openen van een bron niet, probeer het dan niet opnieuw. Zeg het in onderdeel 7 van je rapport en label de bevinding als zoekresultaat. Dat is geen falen van jouw kant: de lezer moet weten waar het antwoord op rust.

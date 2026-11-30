@@ -57,6 +57,8 @@ Maak de map `werkmap/onderzoek/JJJJ-MM-DD-kort-onderwerp/` met een submap `mater
 
 Ga na welke interne kaders erbij zitten: informatiebeveiliging en privacy, AI, afspraken met de ondernemingsraad, IT-landschap, en planning en capaciteit. Wat ontbreekt, kan niet worden getoetst. Dat komt in de onderzoeksopdracht te staan.
 
+Ga ook na of de juridische databron gekoppeld is: je ziet dan hulpmiddelen waarvan de naam begint met `mcp__Legal_Data_Hunter__`. Ontbreken ze, of staan ze er onder een andere naam, dan bereiken de specialisten de databron niet. Zeg dat tegen de gebruiker voordat het onderzoek begint; zonder databron rusten wetsartikelen op de naslag en op zoekresultaten.
+
 ## Stap 2. Interview de gebruiker
 
 Levert de gebruiker een onderzoeksopdracht mee die al is vastgelegd, bijvoorbeeld uit een eerdere sessie, sla het interview dan over. Zet haar als `opdracht.md` in het dossier, zeg in drie zinnen wat je gaat doen en vraag alleen of zij nog klopt. Mist zij een onderdeel uit sjablonen.md, zoals de termijn of de te toetsen stellingen, vul dat dan aan uit wat er staat en laat de gebruiker de aanvulling zien. Ga daarna verder bij stap 4.
@@ -119,6 +121,8 @@ Heeft het technische rapport geen vragen aan de gebruiker en lagen de opties al 
 Start eerst tegelijk `informatiebeveiliging`, `privacy` en `ai-regels`, voor zover de onderzoeksopdracht ze noemt. Geef elk de onderzoeksopdracht, het technische rapport en de gekozen opties mee. Bewaar de rapporten letterlijk als `2-informatiebeveiliging.md`, `3-privacy.md` en `4-ai-regels.md`.
 
 Start daarna `medewerkersimpact` en geef ook de rapporten over privacy en de regels voor AI mee. Wat die zeggen over gegevens van medewerkers en over de vraag of iets AI is, bepaalt wat de ondernemingsraad ervan kan vinden. Bewaar het rapport als `5-medewerkersimpact.md`.
+
+Meldt een specialist in onderdeel 7 dat hij de juridische databron niet had of dat de daglimiet was bereikt, haal de artikelen die hij noemt dan zelf op als dat jou wel lukt. Zet ze als tekst in `materiaal/` en leg ze hem met een vervolgvraag voor. Lukt het jou ook niet, zeg dan in het dossier bij het advies dat de wettekst niet is gelezen.
 
 ## Stap 7. Bewaak de samenhang
 

@@ -9,6 +9,8 @@ Een team van agents voor Claude Code, voor de Cluster Leider Kanalen bij UWV. He
 
 Start sessies voor deze repository in de omgeving **team-overzicht-app**. In die omgeving mogen de agents een vaste lijst officiële sites openen (wetgeving, Staatscourant, Rijksoverheid, de Autoriteit Persoonsgegevens, het NCSC, de SER en EU-bronnen) en de sites die je voor een onderzoek hebt laten toevoegen. In de omgeving 'Default' kunnen ze alleen zoeken en de bronnen zelf niet lezen.
 
+Wetteksten halen de specialisten uit de connector **Legal Data Hunter**. Die moet onder die naam aan je account gekoppeld zijn. Ontbreekt hij, dan zegt de regisseur dat bij de start van een onderzoek.
+
 ## Een vraag laten onderzoeken
 
 1. Typ `/onderzoek` met je vraag in een of twee zinnen. Bijvoorbeeld: "Kunnen we klantgesprekken automatisch laten samenvatten voor onze medewerkers?"
